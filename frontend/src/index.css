@@ -1,0 +1,289 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@property --gradient-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --accent-red: #ef233c;
+    --accent-red-glow: rgba(239, 35, 60, 0.5);
+    --scrollbar-track: #09090b;
+    --scrollbar-thumb: #52525b;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+
+  html {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-size: 16px;
+    line-height: 1.55;
+    background-color: #000000;
+    color: #ffffff;
+    accent-color: #ef233c;
+  }
+
+  :where(a, button, input, textarea, select, [tabindex]):focus-visible {
+    outline: 3px solid #ef233c;
+    outline-offset: 2px;
+  }
+}
+
+.font-manrope {
+  font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+}
+
+.selection-red::selection,
+.selection-red *::selection {
+  background: #ef233c;
+  color: #ffffff;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.12);
+  color: transparent;
+}
+
+/* Fixed top backdrop blur strip */
+.gradient-blur {
+  position: fixed;
+  z-index: 35;
+  inset: 0 0 auto 0;
+  height: 112px;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), transparent);
+  backdrop-filter: blur(8px);
+  mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+/* Red Noir rotating conic-border CTA */
+.shiny-cta {
+  --gradient-angle: 0deg;
+  position: relative;
+  overflow: hidden;
+  border-radius: 9999px;
+  background:
+    linear-gradient(#000000, #000000) padding-box,
+    conic-gradient(
+      from var(--gradient-angle),
+      transparent 0%,
+      #ef233c 10%,
+      #ef233c 25%,
+      transparent 40%,
+      transparent 100%
+    )
+    border-box;
+  border: 2px solid transparent;
+  cursor: pointer;
+  isolation: isolate;
+}
+
+.shiny-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, #ffffff 0.5px, transparent 0);
+  background-size: 4px 4px;
+  opacity: 0.08;
+  z-index: 0;
+}
+
+/* Red Noir subtle grid overlay */
+.noir-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(circle at center, black 40%, transparent 82%);
+}
+
+/* Parallax stars */
+.stars-1 {
+  box-shadow:
+    234px 124px rgba(255, 255, 255, 0.7),
+    654px 345px rgba(255, 255, 255, 0.55),
+    876px 12px rgba(255, 255, 255, 0.65),
+    1200px 800px rgba(239, 35, 60, 0.6),
+    400px 1500px rgba(255, 255, 255, 0.5),
+    1800px 200px rgba(255, 255, 255, 0.7),
+    100px 1000px rgba(255, 255, 255, 0.55),
+    900px 1900px rgba(239, 35, 60, 0.55),
+    500px 600px rgba(255, 255, 255, 0.65),
+    1400px 100px rgba(255, 255, 255, 0.6),
+    300px 400px rgba(255, 255, 255, 0.55),
+    1600px 1200px rgba(255, 255, 255, 0.65);
+}
+
+.stars-2 {
+  box-shadow:
+    123px 456px rgba(255, 255, 255, 0.55),
+    789px 234px rgba(239, 35, 60, 0.5),
+    456px 890px rgba(255, 255, 255, 0.6),
+    1100px 300px rgba(255, 255, 255, 0.45),
+    200px 1200px rgba(255, 255, 255, 0.55),
+    1500px 500px rgba(239, 35, 60, 0.45),
+    600px 1700px rgba(255, 255, 255, 0.55),
+    1300px 900px rgba(255, 255, 255, 0.5);
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes border-spin {
+  from {
+    --gradient-angle: 0deg;
+  }
+  to {
+    --gradient-angle: 360deg;
+  }
+}
+
+@keyframes anim-star {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-2000px);
+  }
+}
+
+@keyframes cb-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cb-ping {
+  75%,
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+/* Opt in to motion only when user has not requested reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .animate-fade-up {
+    animation: fade-in-up 0.7s ease-out both;
+  }
+
+  .shiny-cta {
+    animation: border-spin 2.8s linear infinite;
+  }
+
+  .noir-stars-fast {
+    animation: anim-star 55s linear infinite;
+  }
+
+  .noir-stars-slow {
+    animation: anim-star 90s linear infinite;
+  }
+
+  .cb-spin {
+    animation: cb-spin 1s linear infinite;
+  }
+
+  .noir-ping {
+    animation: cb-ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+}
+
+/* Native dialog scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Scrollbar WebKit fallback */
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 9999px;
+  }
+}
+
+/* Skip link: visually hidden until keyboard focused */
+.skip-link:not(:focus-visible) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus-visible {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 60;
+  background: #ef233c;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 9999px;
+  font-weight: 700;
+}
+
+/* Accessible tab active underline indicator (not color alone) */
+[role='tab'] {
+  position: relative;
+}
+
+[role='tab'][aria-selected='true']::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid #ef233c;
+}
+
+/* Forced Colors Mode (Windows High Contrast) safety */
+@media (forced-colors: active) {
+  .safety-card-red,
+  .safety-card-amber,
+  .safety-card-green {
+    border: 2px solid CanvasText !important;
+  }
+  [role='tab'][aria-selected='true']::after {
+    border-block-end-color: Highlight;
+  }
+}

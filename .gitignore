@@ -1,0 +1,23 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local secrets / environment overrides (use .env.example as template)
+.env
+
+# Frontend dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# OS & logs
+*.log
+.DS_Store
+Thumbs.db

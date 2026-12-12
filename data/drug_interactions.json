@@ -1,0 +1,328 @@
+{
+  "version": "1.0",
+  "description": "Local deterministic drug-drug interaction (DDI) reference pairs for CAREBRIDGE AI.",
+  "interactions": [
+    {
+      "drug_a": "Clopidogrel",
+      "drug_b": "Omeprazole",
+      "severity": "Major",
+      "explanation": "Omeprazole can significantly reduce how well the body activates clopidogrel, weakening blood-clot protection. Doctors often prefer an alternative acid reducer such as pantoprazole.",
+      "source_name": "FDA Drug Safety Communication / Lexicomp"
+    },
+    {
+      "drug_a": "Clopidogrel",
+      "drug_b": "Aspirin",
+      "severity": "Major",
+      "explanation": "Combining two antiplatelet drugs markedly increases the risk of serious gastrointestinal or internal bleeding. Only use together under explicit cardiologist/physician supervision.",
+      "source_name": "FDA DailyMed / ACC-AHA Guidelines"
+    },
+    {
+      "drug_a": "Clopidogrel",
+      "drug_b": "Ibuprofen",
+      "severity": "Major",
+      "explanation": "Ibuprofen adds stomach-irritating and antiplatelet effects to clopidogrel, substantially raising gastrointestinal bleeding risk.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "drug_a": "Ibuprofen",
+      "drug_b": "Prednisone",
+      "severity": "Major",
+      "explanation": "Taking an NSAID together with a systemic corticosteroid significantly increases the risk of stomach ulcers and gastrointestinal bleeding.",
+      "source_name": "FDA DailyMed / NHS Medicines"
+    },
+    {
+      "drug_a": "Celebrex",
+      "drug_b": "Aspirin",
+      "severity": "Major",
+      "explanation": "Combining celecoxib (Celebrex) with aspirin increases the risk of stomach ulcers, gastrointestinal bleeding, and kidney strain.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Celexa",
+      "drug_b": "Tramadol",
+      "severity": "Major",
+      "explanation": "Combining citalopram (Celexa) with tramadol increases the risk of serotonin syndrome (agitation, rapid heart rate, fever, muscle stiffness) and lowers the seizure threshold.",
+      "source_name": "FDA Drug Safety / MedlinePlus"
+    },
+    {
+      "drug_a": "Celexa",
+      "drug_b": "Trazodone",
+      "severity": "Major",
+      "explanation": "Both medications increase serotonin and can additively prolong the heart's QT interval, raising risks of serotonin syndrome and abnormal heart rhythms.",
+      "source_name": "FDA DailyMed / CredibleMeds"
+    },
+    {
+      "drug_a": "Azithromycin",
+      "drug_b": "Celexa",
+      "severity": "Major",
+      "explanation": "Co-administering azithromycin with citalopram (Celexa) can additively prolong the QT interval and increase the risk of serious heart rhythm disturbances.",
+      "source_name": "FDA DailyMed / CredibleMeds"
+    },
+    {
+      "drug_a": "Ciprofloxacin",
+      "drug_b": "Prednisone",
+      "severity": "Major",
+      "explanation": "Using a fluoroquinolone antibiotic alongside a corticosteroid increases the risk of tendon inflammation and tendon rupture, particularly in older adults.",
+      "source_name": "FDA Boxed Warning"
+    },
+    {
+      "drug_a": "Aspirin",
+      "drug_b": "Ibuprofen",
+      "severity": "Moderate",
+      "explanation": "Ibuprofen can interfere with low-dose aspirin's heart-protective antiplatelet effect and increases the risk of stomach irritation and bleeding.",
+      "source_name": "FDA Drug Interaction Advisory"
+    },
+    {
+      "drug_a": "Ibuprofen",
+      "drug_b": "Lisinopril",
+      "severity": "Moderate",
+      "explanation": "NSAIDs like ibuprofen may reduce the blood-pressure-lowering effect of ACE inhibitors and increase the risk of kidney function strain.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "drug_a": "Ibuprofen",
+      "drug_b": "Losartan",
+      "severity": "Moderate",
+      "explanation": "NSAIDs can blunt the blood-pressure effect of losartan and increase kidney stress, especially if dehydrated.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Metformin",
+      "drug_b": "Ciprofloxacin",
+      "severity": "Moderate",
+      "explanation": "Fluoroquinolone antibiotics like ciprofloxacin can cause unpredictable high or low blood sugar fluctuations when taken with diabetes medications like metformin.",
+      "source_name": "FDA Safety Labeling"
+    },
+    {
+      "drug_a": "Cetirizine",
+      "drug_b": "Hydroxyzine",
+      "severity": "Moderate",
+      "explanation": "Both are antihistamines; taking them together increases drowsiness, dry mouth, and slowed alertness without clear added benefit.",
+      "source_name": "NHS Medicines A-Z"
+    },
+    {
+      "drug_a": "Levothyroxine",
+      "drug_b": "Omeprazole",
+      "severity": "Minor",
+      "explanation": "Reduced stomach acid from omeprazole can modestly decrease levothyroxine absorption; spacing doses and monitoring thyroid levels may be advised.",
+      "source_name": "MedlinePlus / Endocrine Practice"
+    },
+    {
+      "drug_a": "Aspirin",
+      "drug_b": "Metformin",
+      "severity": "Minor",
+      "explanation": "Higher doses of aspirin can mildly enhance the blood-glucose-lowering effect of metformin; monitor for symptoms of low blood sugar if used regularly.",
+      "source_name": "MedlinePlus"
+    },
+    {
+      "drug_a": "Warfarin",
+      "drug_b": "Aspirin",
+      "severity": "Major",
+      "explanation": "Combining warfarin with aspirin significantly increases the risk of severe internal or gastrointestinal bleeding unless specifically managed by a specialist.",
+      "source_name": "FDA DailyMed / ACCP Guidelines"
+    },
+    {
+      "drug_a": "Warfarin",
+      "drug_b": "Ibuprofen",
+      "severity": "Major",
+      "explanation": "NSAIDs like ibuprofen markedly raise bleeding risk and stomach irritation when combined with warfarin.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "drug_a": "Warfarin",
+      "drug_b": "Naproxen",
+      "severity": "Major",
+      "explanation": "Naproxen adds antiplatelet effects and stomach-ulcer risk to warfarin, substantially increasing serious bleeding risk.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "drug_a": "Warfarin",
+      "drug_b": "Metronidazole",
+      "severity": "Major",
+      "explanation": "Metronidazole inhibits warfarin metabolism, raising INR and increasing bleeding risk; close INR monitoring or dose adjustment is needed.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Ondansetron",
+      "drug_b": "Azithromycin",
+      "severity": "Moderate",
+      "explanation": "Both medicines can prolong the heart's QT interval; combining them may increase the risk of irregular heart rhythms in susceptible patients.",
+      "source_name": "CredibleMeds / FDA DailyMed"
+    },
+    {
+      "drug_a": "Furosemide",
+      "drug_b": "Naproxen",
+      "severity": "Moderate",
+      "explanation": "NSAIDs like naproxen can blunt the diuretic/blood-pressure effect of furosemide and increase kidney strain.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Telmisartan",
+      "drug_b": "Ibuprofen",
+      "severity": "Moderate",
+      "explanation": "NSAIDs may reduce telmisartan's blood-pressure-lowering effect and increase the risk of kidney function decline.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Doxycycline",
+      "drug_b": "Sucralfate",
+      "severity": "Minor",
+      "explanation": "Sucralfate contains aluminum that can bind doxycycline in the stomach and reduce antibiotic absorption; separate doses by at least 2 hours.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "drug_a": "Tizanidine",
+      "drug_b": "Ciprofloxacin",
+      "severity": "Major",
+      "explanation": "Ciprofloxacin sharply increases tizanidine blood levels, risking severe low blood pressure and excessive sedation.",
+      "source_name": "FDA Boxed Warning"
+    },
+    {
+      "drug_a": "Sildenafil",
+      "drug_b": "Nitroglycerin",
+      "severity": "Major",
+      "explanation": "Combining sildenafil with nitrates like nitroglycerin can cause a sudden, life-threatening drop in blood pressure.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "drug_a": "Sildenafil",
+      "drug_b": "Isosorbide Mononitrate",
+      "severity": "Major",
+      "explanation": "Combining sildenafil with long-acting nitrates risks dangerous hypotension and fainting.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "drug_a": "Tadalafil",
+      "drug_b": "Nitroglycerin",
+      "severity": "Major",
+      "explanation": "Combining tadalafil with nitrates causes severe, potentially fatal blood pressure drops.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "drug_a": "Sacubitril + Valsartan",
+      "drug_b": "Enalapril",
+      "severity": "Major",
+      "explanation": "Combining an ARNI with an ACE inhibitor markedly increases the risk of life-threatening airway swelling (angioedema); wait 36 hours between switches.",
+      "source_name": "FDA Boxed Warning"
+    },
+    {
+      "drug_a": "Sacubitril + Valsartan",
+      "drug_b": "Ramipril",
+      "severity": "Major",
+      "explanation": "Never combine sacubitril/valsartan with ACE inhibitors like ramipril due to severe angioedema risk.",
+      "source_name": "FDA Boxed Warning"
+    },
+    {
+      "drug_a": "Rivaroxaban",
+      "drug_b": "Aspirin",
+      "severity": "Major",
+      "explanation": "Combining rivaroxaban with aspirin significantly increases serious gastrointestinal and internal bleeding risk unless directed by a cardiologist.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Apixaban",
+      "drug_b": "Ibuprofen",
+      "severity": "Major",
+      "explanation": "NSAIDs like ibuprofen add stomach-ulcer and antiplatelet effects to apixaban, elevating major bleeding risk.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "drug_a": "Diclofenac",
+      "drug_b": "Warfarin",
+      "severity": "Major",
+      "explanation": "Combining diclofenac with warfarin greatly increases gastrointestinal and systemic bleeding risk.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Clarithromycin",
+      "drug_b": "Atorvastatin",
+      "severity": "Major",
+      "explanation": "Clarithromycin slows atorvastatin breakdown, raising the risk of severe muscle injury (rhabdomyolysis).",
+      "source_name": "FDA Drug Safety"
+    },
+    {
+      "drug_a": "Fluconazole",
+      "drug_b": "Atorvastatin",
+      "severity": "Moderate",
+      "explanation": "Fluconazole can raise statin levels and increase muscle ache risk; report unexplained muscle pain.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Spironolactone",
+      "drug_b": "Losartan",
+      "severity": "Moderate",
+      "explanation": "Combining spironolactone with an ARB like losartan increases the risk of elevated blood potassium (hyperkalemia).",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Spironolactone",
+      "drug_b": "Lisinopril",
+      "severity": "Moderate",
+      "explanation": "Using spironolactone alongside an ACE inhibitor raises blood potassium; periodic potassium monitoring is advised.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Alprazolam",
+      "drug_b": "Tramadol",
+      "severity": "Major",
+      "explanation": "Combining a benzodiazepine with an opioid analgesic carries a boxed warning for profound sedation, slowed breathing, and overdose risk.",
+      "source_name": "FDA Boxed Warning"
+    },
+    {
+      "drug_a": "Lorazepam",
+      "drug_b": "Tramadol",
+      "severity": "Major",
+      "explanation": "Co-prescribing lorazepam and tramadol increases risks of severe drowsiness, respiratory depression, and coma.",
+      "source_name": "FDA Boxed Warning"
+    },
+    {
+      "drug_a": "Combiflam",
+      "drug_b": "Paracetamol",
+      "severity": "Major",
+      "explanation": "Combiflam already contains paracetamol; taking extra paracetamol (Dolo/Crocin/Calpol) can cause dangerous liver overdose.",
+      "source_name": "CDSCO / FDA DailyMed"
+    },
+    {
+      "drug_a": "Combiflam",
+      "drug_b": "Ibuprofen",
+      "severity": "Major",
+      "explanation": "Combiflam already contains ibuprofen; adding extra ibuprofen increases stomach bleeding and kidney injury risk.",
+      "source_name": "CDSCO / MedlinePlus"
+    },
+    {
+      "drug_a": "Augmentin",
+      "drug_b": "Warfarin",
+      "severity": "Moderate",
+      "explanation": "Amoxicillin/clavulanate can alter gut flora and modestly elevate INR/bleeding risk with warfarin.",
+      "source_name": "MedlinePlus"
+    },
+    {
+      "drug_a": "Shelcal",
+      "drug_b": "Levothyroxine",
+      "severity": "Moderate",
+      "explanation": "Calcium supplements reduce levothyroxine absorption; space doses at least 4 hours apart.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Ferrous Sulfate",
+      "drug_b": "Levothyroxine",
+      "severity": "Moderate",
+      "explanation": "Iron binds levothyroxine in the gut and reduces thyroid hormone absorption; separate by at least 4 hours.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Ferrous Sulfate",
+      "drug_b": "Ciprofloxacin",
+      "severity": "Moderate",
+      "explanation": "Iron supplements sharply reduce ciprofloxacin antibiotic absorption; separate by 2\u20136 hours.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "drug_a": "Pantoprazole",
+      "drug_b": "Clopidogrel",
+      "severity": "Minor",
+      "explanation": "Pantoprazole has minimal effect on clopidogrel activation compared with omeprazole, though monitoring is still good practice.",
+      "source_name": "FDA / ACC-AHA"
+    }
+  ]
+}

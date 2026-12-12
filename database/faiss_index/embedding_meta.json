@@ -1,0 +1,5 @@
+{
+  "provider": "ollama:nomic-embed-text",
+  "backend": "numpy_l2_fallback",
+  "monograph_count": 223
+}

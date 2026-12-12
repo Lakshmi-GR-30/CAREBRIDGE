@@ -1,0 +1,3009 @@
+{
+  "version": "1.0",
+  "description": "Reference dictionary of common medicines and Look-Alike Sound-Alike (LASA) pairs for CAREBRIDGE AI.",
+  "medicines": [
+    {
+      "canonical_name": "Amoxicillin",
+      "aliases": [
+        "Amoxil",
+        "Mox"
+      ],
+      "drug_class": "Penicillin antibiotic",
+      "common_strengths": [
+        "250mg",
+        "500mg",
+        "875mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Paracetamol",
+      "aliases": [
+        "Acetaminophen",
+        "Dolo",
+        "Crocin",
+        "Tylenol",
+        "Dolo 650",
+        "Dolo 500",
+        "Calpol"
+      ],
+      "drug_class": "Analgesic and antipyretic",
+      "common_strengths": [
+        "500mg",
+        "650mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Metformin",
+      "aliases": [
+        "Glucophage",
+        "Glycomet",
+        "Glycomet 500"
+      ],
+      "drug_class": "Biguanide antidiabetic",
+      "common_strengths": [
+        "500mg",
+        "850mg",
+        "1000mg"
+      ],
+      "lasa_pairs": [
+        "Metronidazole"
+      ]
+    },
+    {
+      "canonical_name": "Metronidazole",
+      "aliases": [
+        "Flagyl"
+      ],
+      "drug_class": "Nitroimidazole antibiotic",
+      "common_strengths": [
+        "200mg",
+        "400mg",
+        "500mg"
+      ],
+      "lasa_pairs": [
+        "Metformin"
+      ]
+    },
+    {
+      "canonical_name": "Atorvastatin",
+      "aliases": [
+        "Lipitor",
+        "Atorva"
+      ],
+      "drug_class": "HMG-CoA reductase inhibitor (statin)",
+      "common_strengths": [
+        "10mg",
+        "20mg",
+        "40mg",
+        "80mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Rosuvastatin",
+      "aliases": [
+        "Crestor",
+        "Rosuvas"
+      ],
+      "drug_class": "HMG-CoA reductase inhibitor (statin)",
+      "common_strengths": [
+        "5mg",
+        "10mg",
+        "20mg",
+        "40mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Amlodipine",
+      "aliases": [
+        "Norvasc",
+        "Amlong"
+      ],
+      "drug_class": "Calcium channel blocker",
+      "common_strengths": [
+        "2.5mg",
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Omeprazole",
+      "aliases": [
+        "Prilosec",
+        "Omez",
+        "Omez 20"
+      ],
+      "drug_class": "Proton pump inhibitor",
+      "common_strengths": [
+        "20mg",
+        "40mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Pantoprazole",
+      "aliases": [
+        "Protonix",
+        "Pan",
+        "Pantocid",
+        "Pan 40"
+      ],
+      "drug_class": "Proton pump inhibitor",
+      "common_strengths": [
+        "20mg",
+        "40mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Azithromycin",
+      "aliases": [
+        "Zithromax",
+        "Azithral",
+        "Azee",
+        "Azithral 500"
+      ],
+      "drug_class": "Macrolide antibiotic",
+      "common_strengths": [
+        "250mg",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ciprofloxacin",
+      "aliases": [
+        "Cipro",
+        "Ciplox"
+      ],
+      "drug_class": "Fluoroquinolone antibiotic",
+      "common_strengths": [
+        "250mg",
+        "500mg",
+        "750mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Cetirizine",
+      "aliases": [
+        "Zyrtec",
+        "Cetzine",
+        "Okacet"
+      ],
+      "drug_class": "Second-generation antihistamine",
+      "common_strengths": [
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Losartan",
+      "aliases": [
+        "Cozaar",
+        "Losar"
+      ],
+      "drug_class": "Angiotensin II receptor blocker (ARB)",
+      "common_strengths": [
+        "25mg",
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Lisinopril",
+      "aliases": [
+        "Prinivil",
+        "Zestril"
+      ],
+      "drug_class": "ACE inhibitor",
+      "common_strengths": [
+        "5mg",
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ibuprofen",
+      "aliases": [
+        "Advil",
+        "Motrin",
+        "Brufen"
+      ],
+      "drug_class": "NSAID",
+      "common_strengths": [
+        "200mg",
+        "400mg",
+        "600mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Aspirin",
+      "aliases": [
+        "Ecosprin",
+        "Disprin",
+        "Ecosprin 75"
+      ],
+      "drug_class": "Antiplatelet / NSAID",
+      "common_strengths": [
+        "75mg",
+        "81mg",
+        "150mg",
+        "325mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Levothyroxine",
+      "aliases": [
+        "Synthroid",
+        "Eltroxin",
+        "Thyronorm"
+      ],
+      "drug_class": "Thyroid hormone replacement",
+      "common_strengths": [
+        "25mcg",
+        "50mcg",
+        "75mcg",
+        "100mcg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Salbutamol",
+      "aliases": [
+        "Albuterol",
+        "Ventolin",
+        "Asthalin"
+      ],
+      "drug_class": "Short-acting beta-2 agonist bronchodilator",
+      "common_strengths": [
+        "100mcg",
+        "2mg",
+        "4mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Clopidogrel",
+      "aliases": [
+        "Plavix",
+        "Clopilet"
+      ],
+      "drug_class": "Antiplatelet agent",
+      "common_strengths": [
+        "75mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Montelukast",
+      "aliases": [
+        "Singulair",
+        "Montair"
+      ],
+      "drug_class": "Leukotriene receptor antagonist",
+      "common_strengths": [
+        "4mg",
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Gabapentin",
+      "aliases": [
+        "Neurontin",
+        "Gabantin"
+      ],
+      "drug_class": "Anticonvulsant / neuropathic pain agent",
+      "common_strengths": [
+        "100mg",
+        "300mg",
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Celebrex",
+      "aliases": [
+        "Celecoxib"
+      ],
+      "drug_class": "NSAID (COX-2 selective inhibitor)",
+      "common_strengths": [
+        "100mg",
+        "200mg"
+      ],
+      "lasa_pairs": [
+        "Celexa"
+      ]
+    },
+    {
+      "canonical_name": "Celexa",
+      "aliases": [
+        "Citalopram"
+      ],
+      "drug_class": "SSRI antidepressant",
+      "common_strengths": [
+        "10mg",
+        "20mg",
+        "40mg"
+      ],
+      "lasa_pairs": [
+        "Celebrex"
+      ]
+    },
+    {
+      "canonical_name": "Hydroxyzine",
+      "aliases": [
+        "Atarax",
+        "Vistaril"
+      ],
+      "drug_class": "First-generation antihistamine / anxiolytic",
+      "common_strengths": [
+        "10mg",
+        "25mg",
+        "50mg"
+      ],
+      "lasa_pairs": [
+        "Hydralazine"
+      ]
+    },
+    {
+      "canonical_name": "Hydralazine",
+      "aliases": [
+        "Apresoline"
+      ],
+      "drug_class": "Vasodilator antihypertensive",
+      "common_strengths": [
+        "10mg",
+        "25mg",
+        "50mg"
+      ],
+      "lasa_pairs": [
+        "Hydroxyzine"
+      ]
+    },
+    {
+      "canonical_name": "Prednisone",
+      "aliases": [
+        "Deltasone"
+      ],
+      "drug_class": "Corticosteroid",
+      "common_strengths": [
+        "5mg",
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": [
+        "Prednisolone"
+      ]
+    },
+    {
+      "canonical_name": "Prednisolone",
+      "aliases": [
+        "Omnipred",
+        "Wysolone"
+      ],
+      "drug_class": "Corticosteroid",
+      "common_strengths": [
+        "5mg",
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": [
+        "Prednisone"
+      ]
+    },
+    {
+      "canonical_name": "Glipizide",
+      "aliases": [
+        "Glucotrol"
+      ],
+      "drug_class": "Sulfonylurea antidiabetic",
+      "common_strengths": [
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": [
+        "Glyburide"
+      ]
+    },
+    {
+      "canonical_name": "Glyburide",
+      "aliases": [
+        "Glibenclamide",
+        "DiaBeta"
+      ],
+      "drug_class": "Sulfonylurea antidiabetic",
+      "common_strengths": [
+        "2.5mg",
+        "5mg"
+      ],
+      "lasa_pairs": [
+        "Glipizide"
+      ]
+    },
+    {
+      "canonical_name": "Tramadol",
+      "aliases": [
+        "Ultram"
+      ],
+      "drug_class": "Opioid analgesic",
+      "common_strengths": [
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": [
+        "Trazodone"
+      ]
+    },
+    {
+      "canonical_name": "Trazodone",
+      "aliases": [
+        "Desyrel"
+      ],
+      "drug_class": "Serotonin antagonist and reuptake inhibitor (SARI)",
+      "common_strengths": [
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": [
+        "Tramadol"
+      ]
+    },
+    {
+      "canonical_name": "Doxycycline",
+      "aliases": [
+        "Vibramycin",
+        "Doxt"
+      ],
+      "drug_class": "Tetracycline antibiotic",
+      "common_strengths": [
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Cephalexin",
+      "aliases": [
+        "Keflex",
+        "Phexin"
+      ],
+      "drug_class": "First-generation cephalosporin antibiotic",
+      "common_strengths": [
+        "250mg",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Levofloxacin",
+      "aliases": [
+        "Levaquin",
+        "Levomac"
+      ],
+      "drug_class": "Fluoroquinolone antibiotic",
+      "common_strengths": [
+        "250mg",
+        "500mg",
+        "750mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Sucralfate",
+      "aliases": [
+        "Carafate",
+        "Sucrafil"
+      ],
+      "drug_class": "Gastrointestinal mucosal protectant",
+      "common_strengths": [
+        "500mg",
+        "1g"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Famotidine",
+      "aliases": [
+        "Pepcid",
+        "Famocid"
+      ],
+      "drug_class": "H2-receptor antagonist",
+      "common_strengths": [
+        "20mg",
+        "40mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Domperidone",
+      "aliases": [
+        "Motilium",
+        "Domstal"
+      ],
+      "drug_class": "Prokinetic / antiemetic",
+      "common_strengths": [
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ondansetron",
+      "aliases": [
+        "Zofran",
+        "Emeset"
+      ],
+      "drug_class": "5-HT3 receptor antagonist antiemetic",
+      "common_strengths": [
+        "4mg",
+        "8mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Furosemide",
+      "aliases": [
+        "Lasix",
+        "Frusenex"
+      ],
+      "drug_class": "Loop diuretic",
+      "common_strengths": [
+        "20mg",
+        "40mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Telmisartan",
+      "aliases": [
+        "Micardis",
+        "Telma"
+      ],
+      "drug_class": "Angiotensin II receptor blocker (ARB)",
+      "common_strengths": [
+        "20mg",
+        "40mg",
+        "80mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Carvedilol",
+      "aliases": [
+        "Coreg",
+        "Carloc"
+      ],
+      "drug_class": "Non-selective beta/alpha-1 blocker",
+      "common_strengths": [
+        "3.125mg",
+        "6.25mg",
+        "12.5mg",
+        "25mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Metoprolol",
+      "aliases": [
+        "Lopressor",
+        "Toprol",
+        "Betaloc"
+      ],
+      "drug_class": "Selective beta-1 blocker",
+      "common_strengths": [
+        "25mg",
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Naproxen",
+      "aliases": [
+        "Aleve",
+        "Naprosyn"
+      ],
+      "drug_class": "NSAID",
+      "common_strengths": [
+        "250mg",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Warfarin",
+      "aliases": [
+        "Coumadin",
+        "Warf"
+      ],
+      "drug_class": "Vitamin K antagonist anticoagulant",
+      "common_strengths": [
+        "1mg",
+        "2mg",
+        "5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Clonidine",
+      "aliases": [
+        "Catapres",
+        "Arkamin"
+      ],
+      "drug_class": "Central alpha-2 adrenergic agonist",
+      "common_strengths": [
+        "0.1mg",
+        "0.2mg"
+      ],
+      "lasa_pairs": [
+        "Clonazepam"
+      ]
+    },
+    {
+      "canonical_name": "Clonazepam",
+      "aliases": [
+        "Klonopin",
+        "Rivotril"
+      ],
+      "drug_class": "Benzodiazepine",
+      "common_strengths": [
+        "0.25mg",
+        "0.5mg",
+        "1mg"
+      ],
+      "lasa_pairs": [
+        "Clonidine"
+      ]
+    },
+    {
+      "canonical_name": "Augmentin",
+      "aliases": [
+        "Augmentin 625",
+        "Clavam",
+        "Moxikind-CV",
+        "Amoxiclav"
+      ],
+      "drug_class": "Penicillin + beta-lactamase inhibitor antibiotic",
+      "common_strengths": [
+        "375mg",
+        "625mg",
+        "1g",
+        "500mg/125mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Pan-D",
+      "aliases": [
+        "Pan D",
+        "Pantocid-D",
+        "Pantop-D",
+        "Pantocid DSR"
+      ],
+      "drug_class": "Proton pump inhibitor + prokinetic combination",
+      "common_strengths": [
+        "40mg/30mg",
+        "40mg/10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Montair LC",
+      "aliases": [
+        "Montair-LC",
+        "Montek LC",
+        "Telekast-L"
+      ],
+      "drug_class": "Leukotriene antagonist + antihistamine combination",
+      "common_strengths": [
+        "10mg/5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Combiflam",
+      "aliases": [
+        "Ibugesic Plus",
+        "Flexon"
+      ],
+      "drug_class": "NSAID + analgesic combination",
+      "common_strengths": [
+        "400mg/325mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Allegra",
+      "aliases": [
+        "Fexofenadine",
+        "Allegra 120",
+        "Allegra 180",
+        "Fexova"
+      ],
+      "drug_class": "Non-sedating antihistamine",
+      "common_strengths": [
+        "120mg",
+        "180mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Shelcal",
+      "aliases": [
+        "Shelcal 500",
+        "Gemcal",
+        "Cipcal"
+      ],
+      "drug_class": "Calcium and Vitamin D supplement",
+      "common_strengths": [
+        "500mg/250IU",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Calcium + Vitamin D3",
+      "aliases": [
+        "Calcium Vitamin D3",
+        "Calcium Carbonate + Vitamin D3",
+        "Calcium D3"
+      ],
+      "drug_class": "Fixed-dose Calcium and Vitamin D3 supplement combination",
+      "common_strengths": [
+        "500mg/250IU",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Limcee",
+      "aliases": [
+        "Vitamin C",
+        "Celin",
+        "Limcee 500"
+      ],
+      "drug_class": "Water-soluble vitamin supplement",
+      "common_strengths": [
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Neurobion",
+      "aliases": [
+        "Neurobion Forte",
+        "Polybion",
+        "Vitamin B-Complex"
+      ],
+      "drug_class": "Neurotropic B-vitamin supplement",
+      "common_strengths": [
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Cefixime",
+      "aliases": [
+        "Zifi",
+        "Taxim-O",
+        "Suprax",
+        "Cefixime 200"
+      ],
+      "drug_class": "Third-generation cephalosporin antibiotic",
+      "common_strengths": [
+        "100mg",
+        "200mg",
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Cefpodoxime",
+      "aliases": [
+        "Cepodem",
+        "Monocef-O",
+        "Vantin"
+      ],
+      "drug_class": "Third-generation cephalosporin antibiotic",
+      "common_strengths": [
+        "100mg",
+        "200mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Cefuroxime",
+      "aliases": [
+        "Ceftum",
+        "Zinnat",
+        "Ceftin"
+      ],
+      "drug_class": "Second-generation cephalosporin antibiotic",
+      "common_strengths": [
+        "250mg",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ofloxacin",
+      "aliases": [
+        "Oflox",
+        "Zanocin",
+        "Floxin"
+      ],
+      "drug_class": "Fluoroquinolone antibiotic",
+      "common_strengths": [
+        "200mg",
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Norfloxacin",
+      "aliases": [
+        "Norflox",
+        "Noroxin"
+      ],
+      "drug_class": "Fluoroquinolone antibiotic",
+      "common_strengths": [
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Clarithromycin",
+      "aliases": [
+        "Claribid",
+        "Biaxin",
+        "Klacid"
+      ],
+      "drug_class": "Macrolide antibiotic",
+      "common_strengths": [
+        "250mg",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Erythromycin",
+      "aliases": [
+        "Althrocin",
+        "Erythrocin"
+      ],
+      "drug_class": "Macrolide antibiotic",
+      "common_strengths": [
+        "250mg",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Clindamycin",
+      "aliases": [
+        "Dalacin",
+        "Dalacin C",
+        "Cleocin"
+      ],
+      "drug_class": "Lincosamide antibiotic",
+      "common_strengths": [
+        "150mg",
+        "300mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Nitrofurantoin",
+      "aliases": [
+        "Furadantin",
+        "Martifur",
+        "Macrobid"
+      ],
+      "drug_class": "Urinary tract antibacterial",
+      "common_strengths": [
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Linezolid",
+      "aliases": [
+        "Lizolid",
+        "Zyvox"
+      ],
+      "drug_class": "Oxazolidinone antibiotic",
+      "common_strengths": [
+        "600mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Fluconazole",
+      "aliases": [
+        "Forcan",
+        "Diflucan",
+        "Zocon"
+      ],
+      "drug_class": "Triazole antifungal",
+      "common_strengths": [
+        "150mg",
+        "200mg",
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Itraconazole",
+      "aliases": [
+        "Canditral",
+        "Sporanox",
+        "Itaspor"
+      ],
+      "drug_class": "Triazole antifungal",
+      "common_strengths": [
+        "100mg",
+        "200mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Acyclovir",
+      "aliases": [
+        "Zovirax",
+        "Acivir"
+      ],
+      "drug_class": "Antiviral agent",
+      "common_strengths": [
+        "400mg",
+        "800mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Valacyclovir",
+      "aliases": [
+        "Valcivir",
+        "Valtrex"
+      ],
+      "drug_class": "Antiviral prodrug",
+      "common_strengths": [
+        "500mg",
+        "1g"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Albendazole",
+      "aliases": [
+        "Zentel",
+        "Albenza",
+        "Bandy"
+      ],
+      "drug_class": "Anthelmintic",
+      "common_strengths": [
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ivermectin",
+      "aliases": [
+        "Ivecop",
+        "Stromectol",
+        "Ivermectol"
+      ],
+      "drug_class": "Antiparasitic",
+      "common_strengths": [
+        "6mg",
+        "12mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Rifaximin",
+      "aliases": [
+        "Rifagut",
+        "Xifaxan"
+      ],
+      "drug_class": "Non-absorbed gut antibiotic",
+      "common_strengths": [
+        "400mg",
+        "550mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Diclofenac",
+      "aliases": [
+        "Voveran",
+        "Voltaren",
+        "Reactin"
+      ],
+      "drug_class": "NSAID",
+      "common_strengths": [
+        "50mg",
+        "75mg",
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Aceclofenac",
+      "aliases": [
+        "Zerodol",
+        "Hifenac",
+        "Aceclo"
+      ],
+      "drug_class": "NSAID",
+      "common_strengths": [
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Etoricoxib",
+      "aliases": [
+        "Nucoxia",
+        "Etoshine",
+        "Arcoxia"
+      ],
+      "drug_class": "Selective COX-2 NSAID",
+      "common_strengths": [
+        "60mg",
+        "90mg",
+        "120mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ketorolac",
+      "aliases": [
+        "Ketorol",
+        "Ketorol-DT",
+        "Toradol"
+      ],
+      "drug_class": "Potent short-term NSAID",
+      "common_strengths": [
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Mefenamic Acid",
+      "aliases": [
+        "Meftal",
+        "Ponstel"
+      ],
+      "drug_class": "NSAID",
+      "common_strengths": [
+        "250mg",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Piroxicam",
+      "aliases": [
+        "Dolonex",
+        "Feldene"
+      ],
+      "drug_class": "Long-acting NSAID",
+      "common_strengths": [
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Thiocolchicoside",
+      "aliases": [
+        "Myoril",
+        "Thiospas"
+      ],
+      "drug_class": "Central muscle relaxant",
+      "common_strengths": [
+        "4mg",
+        "8mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Tizanidine",
+      "aliases": [
+        "Sirdalud",
+        "Zanaflex",
+        "Tizan"
+      ],
+      "drug_class": "Alpha-2 adrenergic muscle relaxant",
+      "common_strengths": [
+        "2mg",
+        "4mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Baclofen",
+      "aliases": [
+        "Liofen",
+        "Lioresal"
+      ],
+      "drug_class": "GABA-B agonist muscle relaxant",
+      "common_strengths": [
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Rabeprazole",
+      "aliases": [
+        "Razo",
+        "Rabicip",
+        "Aciphex"
+      ],
+      "drug_class": "Proton pump inhibitor",
+      "common_strengths": [
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Lansoprazole",
+      "aliases": [
+        "Prevacid",
+        "Lanzol"
+      ],
+      "drug_class": "Proton pump inhibitor",
+      "common_strengths": [
+        "15mg",
+        "30mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ranitidine",
+      "aliases": [
+        "Aciloc",
+        "Zantac"
+      ],
+      "drug_class": "H2-receptor antagonist",
+      "common_strengths": [
+        "150mg",
+        "300mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Metoclopramide",
+      "aliases": [
+        "Perinorm",
+        "Reglan"
+      ],
+      "drug_class": "Prokinetic / antiemetic",
+      "common_strengths": [
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Dicyclomine",
+      "aliases": [
+        "Cyclopam",
+        "Bentyl"
+      ],
+      "drug_class": "Antispasmodic anticholinergic",
+      "common_strengths": [
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Drotaverine",
+      "aliases": [
+        "Drotin",
+        "Drotin-DS"
+      ],
+      "drug_class": "Smooth-muscle antispasmodic",
+      "common_strengths": [
+        "40mg",
+        "80mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Loperamide",
+      "aliases": [
+        "Imodium",
+        "Eldoper",
+        "Roko"
+      ],
+      "drug_class": "Antidiarrheal",
+      "common_strengths": [
+        "2mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Bisacodyl",
+      "aliases": [
+        "Dulcolax",
+        "Julax"
+      ],
+      "drug_class": "Stimulant laxative",
+      "common_strengths": [
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Lactulose",
+      "aliases": [
+        "Duphalac",
+        "Looz"
+      ],
+      "drug_class": "Osmotic laxative",
+      "common_strengths": [
+        "10g/15ml",
+        "15ml"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ursodeoxycholic Acid",
+      "aliases": [
+        "Udiliv",
+        "Ursocol",
+        "Actigall"
+      ],
+      "drug_class": "Bile acid therapy",
+      "common_strengths": [
+        "150mg",
+        "300mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Olmesartan",
+      "aliases": [
+        "Olmesar",
+        "Benicar",
+        "Olmy"
+      ],
+      "drug_class": "ARB antihypertensive",
+      "common_strengths": [
+        "20mg",
+        "40mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Valsartan",
+      "aliases": [
+        "Diovan",
+        "Valzaar"
+      ],
+      "drug_class": "ARB antihypertensive",
+      "common_strengths": [
+        "80mg",
+        "160mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Enalapril",
+      "aliases": [
+        "Envas",
+        "Vasotec"
+      ],
+      "drug_class": "ACE inhibitor",
+      "common_strengths": [
+        "2.5mg",
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ramipril",
+      "aliases": [
+        "Cardace",
+        "Altace"
+      ],
+      "drug_class": "ACE inhibitor",
+      "common_strengths": [
+        "2.5mg",
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Atenolol",
+      "aliases": [
+        "Tenormin",
+        "Aten"
+      ],
+      "drug_class": "Beta-1 selective blocker",
+      "common_strengths": [
+        "25mg",
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Bisoprolol",
+      "aliases": [
+        "Concor",
+        "Zebeta"
+      ],
+      "drug_class": "Selective beta-1 blocker",
+      "common_strengths": [
+        "2.5mg",
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Nebivolol",
+      "aliases": [
+        "Nebicard",
+        "Bystolic"
+      ],
+      "drug_class": "Beta-1 blocker with vasodilator effect",
+      "common_strengths": [
+        "2.5mg",
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Propranolol",
+      "aliases": [
+        "Inderal",
+        "Ciplar",
+        "Ciplar LA"
+      ],
+      "drug_class": "Non-selective beta-blocker",
+      "common_strengths": [
+        "10mg",
+        "20mg",
+        "40mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Diltiazem",
+      "aliases": [
+        "Dilzem",
+        "Cardizem"
+      ],
+      "drug_class": "Calcium channel blocker",
+      "common_strengths": [
+        "30mg",
+        "60mg",
+        "90mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Nifedipine",
+      "aliases": [
+        "Nicardia",
+        "Procardia",
+        "Adalat"
+      ],
+      "drug_class": "Calcium channel blocker",
+      "common_strengths": [
+        "10mg",
+        "20mg",
+        "30mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Torsemide",
+      "aliases": [
+        "Dytor",
+        "Demadex"
+      ],
+      "drug_class": "Loop diuretic",
+      "common_strengths": [
+        "5mg",
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Spironolactone",
+      "aliases": [
+        "Aldactone"
+      ],
+      "drug_class": "Potassium-sparing diuretic",
+      "common_strengths": [
+        "25mg",
+        "50mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Hydrochlorothiazide",
+      "aliases": [
+        "Aquazide",
+        "HCTZ",
+        "Microzide"
+      ],
+      "drug_class": "Thiazide diuretic",
+      "common_strengths": [
+        "12.5mg",
+        "25mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Chlorthalidone",
+      "aliases": [
+        "Thalitone",
+        "Clorpres"
+      ],
+      "drug_class": "Thiazide-like diuretic",
+      "common_strengths": [
+        "6.25mg",
+        "12.5mg",
+        "25mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Digoxin",
+      "aliases": [
+        "Lanoxin"
+      ],
+      "drug_class": "Cardiac glycoside",
+      "common_strengths": [
+        "0.125mg",
+        "0.25mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Isosorbide Mononitrate",
+      "aliases": [
+        "Imdur",
+        "Monotrate",
+        "Ismo"
+      ],
+      "drug_class": "Nitrate vasodilator",
+      "common_strengths": [
+        "20mg",
+        "30mg",
+        "60mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Nitroglycerin",
+      "aliases": [
+        "Sorbitrate",
+        "Nitrostat"
+      ],
+      "drug_class": "Nitrate vasodilator",
+      "common_strengths": [
+        "0.4mg",
+        "5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Fenofibrate",
+      "aliases": [
+        "Lipicard",
+        "Tricor"
+      ],
+      "drug_class": "Fibrate lipid-lowering agent",
+      "common_strengths": [
+        "145mg",
+        "160mg",
+        "200mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ezetimibe",
+      "aliases": [
+        "Ezedoc",
+        "Zetia"
+      ],
+      "drug_class": "Cholesterol absorption inhibitor",
+      "common_strengths": [
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Rivaroxaban",
+      "aliases": [
+        "Xarelto"
+      ],
+      "drug_class": "Direct oral anticoagulant (Factor Xa inhibitor)",
+      "common_strengths": [
+        "10mg",
+        "15mg",
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Apixaban",
+      "aliases": [
+        "Eliquis"
+      ],
+      "drug_class": "Direct oral anticoagulant (Factor Xa inhibitor)",
+      "common_strengths": [
+        "2.5mg",
+        "5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ticagrelor",
+      "aliases": [
+        "Brilinta",
+        "Brilique"
+      ],
+      "drug_class": "Antiplatelet agent",
+      "common_strengths": [
+        "60mg",
+        "90mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Tranexamic Acid",
+      "aliases": [
+        "Pause",
+        "Trenaxa",
+        "Lysteda"
+      ],
+      "drug_class": "Antifibrinolytic",
+      "common_strengths": [
+        "500mg",
+        "650mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Glimepiride",
+      "aliases": [
+        "Amaryl",
+        "Glimestar"
+      ],
+      "drug_class": "Sulfonylurea antidiabetic",
+      "common_strengths": [
+        "1mg",
+        "2mg",
+        "4mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Sitagliptin",
+      "aliases": [
+        "Januvia",
+        "Istavel"
+      ],
+      "drug_class": "DPP-4 inhibitor antidiabetic",
+      "common_strengths": [
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Vildagliptin",
+      "aliases": [
+        "Galvus",
+        "Zomelis"
+      ],
+      "drug_class": "DPP-4 inhibitor antidiabetic",
+      "common_strengths": [
+        "50mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Teneligliptin",
+      "aliases": [
+        "Tenepure",
+        "Tenepla",
+        "Ziten"
+      ],
+      "drug_class": "DPP-4 inhibitor antidiabetic",
+      "common_strengths": [
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Empagliflozin",
+      "aliases": [
+        "Jardiance",
+        "Gibtulio"
+      ],
+      "drug_class": "SGLT2 inhibitor",
+      "common_strengths": [
+        "10mg",
+        "25mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Dapagliflozin",
+      "aliases": [
+        "Forxiga",
+        "Farxiga",
+        "Udapa"
+      ],
+      "drug_class": "SGLT2 inhibitor",
+      "common_strengths": [
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Pioglitazone",
+      "aliases": [
+        "Actos",
+        "Pioz"
+      ],
+      "drug_class": "Thiazolidinedione antidiabetic",
+      "common_strengths": [
+        "15mg",
+        "30mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Voglibose",
+      "aliases": [
+        "Volix",
+        "Vocarb"
+      ],
+      "drug_class": "Alpha-glucosidase inhibitor",
+      "common_strengths": [
+        "0.2mg",
+        "0.3mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Carbimazole",
+      "aliases": [
+        "Neomercazole"
+      ],
+      "drug_class": "Antithyroid agent",
+      "common_strengths": [
+        "5mg",
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Levocetirizine",
+      "aliases": [
+        "Xyzal",
+        "Teczine",
+        "Levocet"
+      ],
+      "drug_class": "Second-generation antihistamine",
+      "common_strengths": [
+        "5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Loratadine",
+      "aliases": [
+        "Claritin",
+        "Lorfast"
+      ],
+      "drug_class": "Non-sedating antihistamine",
+      "common_strengths": [
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Chlorpheniramine",
+      "aliases": [
+        "Piriton",
+        "CPM"
+      ],
+      "drug_class": "First-generation antihistamine",
+      "common_strengths": [
+        "4mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Budesonide",
+      "aliases": [
+        "Budecort",
+        "Pulmicort"
+      ],
+      "drug_class": "Inhaled corticosteroid",
+      "common_strengths": [
+        "200mcg",
+        "400mcg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Fluticasone",
+      "aliases": [
+        "Flixonase",
+        "Flohale",
+        "Flonase"
+      ],
+      "drug_class": "Corticosteroid spray/inhaler",
+      "common_strengths": [
+        "50mcg",
+        "125mcg",
+        "250mcg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Tiotropium",
+      "aliases": [
+        "Tiova",
+        "Spiriva"
+      ],
+      "drug_class": "Long-acting muscarinic bronchodilator",
+      "common_strengths": [
+        "18mcg",
+        "9mcg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Acebrophylline",
+      "aliases": [
+        "AB Phylline"
+      ],
+      "drug_class": "Bronchodilator / mucoregulator",
+      "common_strengths": [
+        "100mg",
+        "200mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Acetylcysteine",
+      "aliases": [
+        "Mucomix",
+        "Mucinac",
+        "NAC"
+      ],
+      "drug_class": "Mucolytic",
+      "common_strengths": [
+        "600mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ambroxol",
+      "aliases": [
+        "Mucolite",
+        "Ambrodil"
+      ],
+      "drug_class": "Mucolytic expectorant",
+      "common_strengths": [
+        "30mg",
+        "75mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Dextromethorphan",
+      "aliases": [
+        "Benadryl DR",
+        "Delsym"
+      ],
+      "drug_class": "Cough suppressant",
+      "common_strengths": [
+        "10mg",
+        "15mg",
+        "30mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Pregabalin",
+      "aliases": [
+        "Lyrica",
+        "Pregalin",
+        "Maxgalin"
+      ],
+      "drug_class": "Gabapentinoid",
+      "common_strengths": [
+        "75mg",
+        "150mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Amitriptyline",
+      "aliases": [
+        "Tryptomer",
+        "Elavil"
+      ],
+      "drug_class": "Tricyclic antidepressant / neuropathic pain agent",
+      "common_strengths": [
+        "10mg",
+        "25mg",
+        "50mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Duloxetine",
+      "aliases": [
+        "Cymbalta",
+        "Duzela"
+      ],
+      "drug_class": "SNRI",
+      "common_strengths": [
+        "20mg",
+        "30mg",
+        "60mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Escitalopram",
+      "aliases": [
+        "Nexito",
+        "Lexapro",
+        "Cipralex"
+      ],
+      "drug_class": "SSRI antidepressant",
+      "common_strengths": [
+        "5mg",
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Sertraline",
+      "aliases": [
+        "Zoloft",
+        "Serta",
+        "Daxid"
+      ],
+      "drug_class": "SSRI antidepressant",
+      "common_strengths": [
+        "25mg",
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Fluoxetine",
+      "aliases": [
+        "Prozac",
+        "Fludac"
+      ],
+      "drug_class": "SSRI antidepressant",
+      "common_strengths": [
+        "10mg",
+        "20mg",
+        "40mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Alprazolam",
+      "aliases": [
+        "Alprax",
+        "Xanax",
+        "Restyl"
+      ],
+      "drug_class": "Benzodiazepine",
+      "common_strengths": [
+        "0.25mg",
+        "0.5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Lorazepam",
+      "aliases": [
+        "Ativan",
+        "Lopez"
+      ],
+      "drug_class": "Benzodiazepine",
+      "common_strengths": [
+        "0.5mg",
+        "1mg",
+        "2mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Zolpidem",
+      "aliases": [
+        "Zolfresh",
+        "Ambien",
+        "Nitrest"
+      ],
+      "drug_class": "Sedative-hypnotic",
+      "common_strengths": [
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Levetiracetam",
+      "aliases": [
+        "Keppra",
+        "Levipil",
+        "Levexa"
+      ],
+      "drug_class": "Anticonvulsant",
+      "common_strengths": [
+        "250mg",
+        "500mg",
+        "750mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Betahistine",
+      "aliases": [
+        "Vertin",
+        "Betaserc"
+      ],
+      "drug_class": "Histamine H1 agonist / H3 antagonist",
+      "common_strengths": [
+        "8mg",
+        "16mg",
+        "24mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Flunarizine",
+      "aliases": [
+        "Sibelium",
+        "Migarid"
+      ],
+      "drug_class": "Calcium-channel migraine preventative",
+      "common_strengths": [
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Sumatriptan",
+      "aliases": [
+        "Suminat",
+        "Imitrex"
+      ],
+      "drug_class": "Triptan migraine reliever",
+      "common_strengths": [
+        "25mg",
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Cholecalciferol",
+      "aliases": [
+        "Uprise-D3",
+        "D-Rise",
+        "Vitamin D3",
+        "Calcirol"
+      ],
+      "drug_class": "Vitamin D3 supplement",
+      "common_strengths": [
+        "1000IU",
+        "2000IU",
+        "60000IU"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Methylcobalamin",
+      "aliases": [
+        "Mecobal",
+        "Methycobal",
+        "Nurokind"
+      ],
+      "drug_class": "Active Vitamin B12 supplement",
+      "common_strengths": [
+        "500mcg",
+        "1500mcg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Folic Acid",
+      "aliases": [
+        "Folvite",
+        "Folate"
+      ],
+      "drug_class": "B-vitamin supplement",
+      "common_strengths": [
+        "5mg",
+        "400mcg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ferrous Sulfate",
+      "aliases": [
+        "Autrin",
+        "Fefol",
+        "Orofer"
+      ],
+      "drug_class": "Oral iron supplement",
+      "common_strengths": [
+        "100mg",
+        "200mg",
+        "325mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Zinc Sulfate",
+      "aliases": [
+        "Zincovit",
+        "Zinconia"
+      ],
+      "drug_class": "Mineral supplement",
+      "common_strengths": [
+        "20mg",
+        "50mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Allopurinol",
+      "aliases": [
+        "Zyloric",
+        "Zyloprim"
+      ],
+      "drug_class": "Xanthine oxidase inhibitor",
+      "common_strengths": [
+        "100mg",
+        "300mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Febuxostat",
+      "aliases": [
+        "Febustat",
+        "Uloric",
+        "Zurig"
+      ],
+      "drug_class": "Xanthine oxidase inhibitor",
+      "common_strengths": [
+        "40mg",
+        "80mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Tamsulosin",
+      "aliases": [
+        "Urimax",
+        "Flomax",
+        "Veltam"
+      ],
+      "drug_class": "Alpha-1A blocker",
+      "common_strengths": [
+        "0.4mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Silodosin",
+      "aliases": [
+        "Silodal",
+        "Rapaflo"
+      ],
+      "drug_class": "Selective alpha-1A blocker",
+      "common_strengths": [
+        "4mg",
+        "8mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Deflazacort",
+      "aliases": [
+        "Defcort",
+        "Emflaza"
+      ],
+      "drug_class": "Corticosteroid",
+      "common_strengths": [
+        "6mg",
+        "12mg",
+        "24mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Methylprednisolone",
+      "aliases": [
+        "Medrol",
+        "Solu-Medrol"
+      ],
+      "drug_class": "Corticosteroid",
+      "common_strengths": [
+        "4mg",
+        "8mg",
+        "16mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Dexamethasone",
+      "aliases": [
+        "Decadron",
+        "Dexona"
+      ],
+      "drug_class": "Potent corticosteroid",
+      "common_strengths": [
+        "0.5mg",
+        "4mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ondansetron + Pantoprazole",
+      "aliases": [
+        "Emeset-O"
+      ],
+      "drug_class": "Antiemetic reference",
+      "common_strengths": [
+        "4mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Domperidone + Rabeprazole",
+      "aliases": [
+        "Razo-D",
+        "Rabekind-DSR",
+        "Cyra-D"
+      ],
+      "drug_class": "PPI + prokinetic combination",
+      "common_strengths": [
+        "20mg/30mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Telmisartan + Amlodipine",
+      "aliases": [
+        "Telma-AM",
+        "Telmikind-AM",
+        "Twynsta"
+      ],
+      "drug_class": "ARB + calcium channel blocker combination",
+      "common_strengths": [
+        "40mg/5mg",
+        "80mg/5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Metformin + Glimepiride",
+      "aliases": [
+        "Glycomet-GP",
+        "Amaryl M",
+        "Glimestar-M"
+      ],
+      "drug_class": "Antidiabetic combination",
+      "common_strengths": [
+        "500mg/1mg",
+        "500mg/2mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Losartan + Hydrochlorothiazide",
+      "aliases": [
+        "Losar-H",
+        "Hyzaar"
+      ],
+      "drug_class": "ARB + thiazide combination",
+      "common_strengths": [
+        "50mg/12.5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Atorvastatin + Aspirin",
+      "aliases": [
+        "Atorva-Asp",
+        "Ecosprin AV"
+      ],
+      "drug_class": "Statin + antiplatelet combination",
+      "common_strengths": [
+        "10mg/75mg",
+        "20mg/75mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Cetirizine + Paracetamol + Phenylephrine",
+      "aliases": [
+        "Sinarest",
+        "Cheston Cold",
+        "Wikoryl"
+      ],
+      "drug_class": "Cold & allergy combination",
+      "common_strengths": [
+        "500mg/10mg/5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Lisinopril + Hydrochlorothiazide",
+      "aliases": [
+        "Zestoretic",
+        "Prinzide"
+      ],
+      "drug_class": "ACE inhibitor + thiazide diuretic",
+      "common_strengths": [
+        "10mg/12.5mg",
+        "20mg/12.5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Carvedilol + Ivabradine",
+      "aliases": [
+        "Coralan",
+        "Ivabrad"
+      ],
+      "drug_class": "Funny-channel heart-rate reducer",
+      "common_strengths": [
+        "5mg",
+        "7.5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Sacubitril + Valsartan",
+      "aliases": [
+        "Entresto",
+        "Vymada"
+      ],
+      "drug_class": "ARNI heart failure therapy",
+      "common_strengths": [
+        "50mg",
+        "100mg",
+        "200mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Amlodipine + Atenolol",
+      "aliases": [
+        "Amlopres-AT",
+        "Amlokind-AT"
+      ],
+      "drug_class": "CCB + beta-blocker combination",
+      "common_strengths": [
+        "5mg/50mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Amoxicillin + Lactobacillus",
+      "aliases": [
+        "Moxikind",
+        "Novamox"
+      ],
+      "drug_class": "Penicillin antibiotic",
+      "common_strengths": [
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ornidazole + Ofloxacin",
+      "aliases": [
+        "Oflox-OZ",
+        "Zanocin-OZ",
+        "Ornof"
+      ],
+      "drug_class": "Antibiotic + antiprotozoal combination",
+      "common_strengths": [
+        "200mg/500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ciprofloxacin + Tinidazole",
+      "aliases": [
+        "Ciplox-TZ",
+        "Cifran-CT"
+      ],
+      "drug_class": "Antibiotic + antiprotozoal combination",
+      "common_strengths": [
+        "500mg/600mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Domperidone + Esomeprazole",
+      "aliases": [
+        "Nexpro-RD",
+        "Sompraz-D"
+      ],
+      "drug_class": "PPI + prokinetic combination",
+      "common_strengths": [
+        "40mg/30mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Aceclofenac + Paracetamol",
+      "aliases": [
+        "Zerodol-P",
+        "Hifenac-P",
+        "Aldigesic-P"
+      ],
+      "drug_class": "NSAID + analgesic combination",
+      "common_strengths": [
+        "100mg/325mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Aceclofenac + Paracetamol + Serratiopeptidase",
+      "aliases": [
+        "Zerodol-SP",
+        "Hifenac-D"
+      ],
+      "drug_class": "NSAID + analgesic + enzyme",
+      "common_strengths": [
+        "100mg/325mg/15mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Trypsin + Chymotrypsin",
+      "aliases": [
+        "Chymoral Forte"
+      ],
+      "drug_class": "Proteolytic enzyme supplement",
+      "common_strengths": [
+        "100000AU"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Chlorzoxazone + Paracetamol + Diclofenac",
+      "aliases": [
+        "Mobizox",
+        "Myospaz Forte"
+      ],
+      "drug_class": "NSAID + analgesic + muscle relaxant",
+      "common_strengths": [
+        "50mg/325mg/250mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Paracetamol + Tramadol",
+      "aliases": [
+        "Ultracet",
+        "Calpol-T"
+      ],
+      "drug_class": "Opioid + analgesic combination",
+      "common_strengths": [
+        "37.5mg/325mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Cinnarizine",
+      "aliases": [
+        "Stugeron",
+        "Vertigon"
+      ],
+      "drug_class": "Antihistamine / vestibular suppressant",
+      "common_strengths": [
+        "25mg",
+        "75mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Prochlorperazine",
+      "aliases": [
+        "Stemetil",
+        "Compazine"
+      ],
+      "drug_class": "Antiemetic / anti-vertigo",
+      "common_strengths": [
+        "5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Pheniramine",
+      "aliases": [
+        "Avil",
+        "Avil 25"
+      ],
+      "drug_class": "First-generation antihistamine",
+      "common_strengths": [
+        "25mg",
+        "50mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Bilastine",
+      "aliases": [
+        "Bilasure",
+        "Bilaxten",
+        "Bila"
+      ],
+      "drug_class": "Non-sedating antihistamine",
+      "common_strengths": [
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ebastine",
+      "aliases": [
+        "Ebast",
+        "Kestine"
+      ],
+      "drug_class": "Second-generation antihistamine",
+      "common_strengths": [
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Mometasone",
+      "aliases": [
+        "Nasonex",
+        "Metaspray",
+        "Momate"
+      ],
+      "drug_class": "Corticosteroid nasal spray / topical",
+      "common_strengths": [
+        "50mcg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Budesonide + Formoterol",
+      "aliases": [
+        "Foracort",
+        "Symbicort",
+        "Budamate"
+      ],
+      "drug_class": "ICS + LABA inhaler",
+      "common_strengths": [
+        "200mcg/6mcg",
+        "400mcg/6mcg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Salmeterol + Fluticasone",
+      "aliases": [
+        "Seroflo",
+        "Advair"
+      ],
+      "drug_class": "ICS + LABA inhaler",
+      "common_strengths": [
+        "250mcg/50mcg",
+        "500mcg/50mcg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Doxofylline",
+      "aliases": [
+        "Doxolin",
+        "Doxobid"
+      ],
+      "drug_class": "Methylxanthine bronchodilator",
+      "common_strengths": [
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Sildenafil",
+      "aliases": [
+        "Viagra",
+        "Manforce",
+        "Caverta"
+      ],
+      "drug_class": "PDE5 inhibitor",
+      "common_strengths": [
+        "25mg",
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Tadalafil",
+      "aliases": [
+        "Cialis",
+        "Tadalis",
+        "Megalis"
+      ],
+      "drug_class": "Long-acting PDE5 inhibitor",
+      "common_strengths": [
+        "5mg",
+        "10mg",
+        "20mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Finasteride",
+      "aliases": [
+        "Proscar",
+        "Finpecia",
+        "Finax"
+      ],
+      "drug_class": "5-alpha reductase inhibitor",
+      "common_strengths": [
+        "1mg",
+        "5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Dutasteride",
+      "aliases": [
+        "Avodart",
+        "Dutas"
+      ],
+      "drug_class": "5-alpha reductase inhibitor",
+      "common_strengths": [
+        "0.5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Mupirocin",
+      "aliases": [
+        "T-Bact",
+        "Bactroban"
+      ],
+      "drug_class": "Topical antibacterial ointment",
+      "common_strengths": [
+        "2%"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Clotrimazole",
+      "aliases": [
+        "Candid",
+        "Lotrimin"
+      ],
+      "drug_class": "Topical/local antifungal",
+      "common_strengths": [
+        "1%"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ketoconazole",
+      "aliases": [
+        "Nizoral",
+        "Keto"
+      ],
+      "drug_class": "Topical antifungal",
+      "common_strengths": [
+        "2%"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Tobramycin",
+      "aliases": [
+        "Tobrex",
+        "Tobacin"
+      ],
+      "drug_class": "Ophthalmic aminoglycoside antibiotic",
+      "common_strengths": [
+        "0.3%"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Moxifloxacin",
+      "aliases": [
+        "Vigamox",
+        "Moxicip",
+        "Avelox"
+      ],
+      "drug_class": "Fluoroquinolone antibiotic / eye drops",
+      "common_strengths": [
+        "0.5%",
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Carboxymethylcellulose",
+      "aliases": [
+        "Refresh Tears",
+        "Lubrex"
+      ],
+      "drug_class": "Lubricating artificial tears",
+      "common_strengths": [
+        "0.5%",
+        "1%"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Vitamin E",
+      "aliases": [
+        "Evion",
+        "Evion 400"
+      ],
+      "drug_class": "Fat-soluble antioxidant vitamin",
+      "common_strengths": [
+        "200mg",
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Biotin",
+      "aliases": [
+        "Keraglo",
+        "Biotin 10mg"
+      ],
+      "drug_class": "B-vitamin supplement",
+      "common_strengths": [
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Sodium Valproate",
+      "aliases": [
+        "Valparin",
+        "Encorate",
+        "Depakote"
+      ],
+      "drug_class": "Anticonvulsant / mood stabilizer",
+      "common_strengths": [
+        "200mg",
+        "300mg",
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Carbamazepine",
+      "aliases": [
+        "Tegretol",
+        "Zen",
+        "Mazetol"
+      ],
+      "drug_class": "Anticonvulsant / neuralgia agent",
+      "common_strengths": [
+        "100mg",
+        "200mg",
+        "400mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Phenytoin",
+      "aliases": [
+        "Eptoin",
+        "Dilantin"
+      ],
+      "drug_class": "Anticonvulsant",
+      "common_strengths": [
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Risperidone",
+      "aliases": [
+        "Risdone",
+        "Risperdal",
+        "Sizodon"
+      ],
+      "drug_class": "Atypical antipsychotic",
+      "common_strengths": [
+        "0.5mg",
+        "1mg",
+        "2mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Olanzapine",
+      "aliases": [
+        "Oleanz",
+        "Zyprexa"
+      ],
+      "drug_class": "Atypical antipsychotic",
+      "common_strengths": [
+        "2.5mg",
+        "5mg",
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Quetiapine",
+      "aliases": [
+        "Seroquel",
+        "Qutipin"
+      ],
+      "drug_class": "Atypical antipsychotic",
+      "common_strengths": [
+        "25mg",
+        "50mg",
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Mirtazapine",
+      "aliases": [
+        "Mirtaz",
+        "Remeron"
+      ],
+      "drug_class": "Atypical antidepressant",
+      "common_strengths": [
+        "7.5mg",
+        "15mg",
+        "30mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Venlafaxine",
+      "aliases": [
+        "Effexor",
+        "Venlor"
+      ],
+      "drug_class": "SNRI antidepressant",
+      "common_strengths": [
+        "37.5mg",
+        "75mg",
+        "150mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Clonazepam + Escitalopram",
+      "aliases": [
+        "Nexito Plus",
+        "Serta-Plus"
+      ],
+      "drug_class": "SSRI + benzodiazepine combination",
+      "common_strengths": [
+        "10mg/0.5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Ursodeoxycholic + Silymarin",
+      "aliases": [
+        "Silybon",
+        "Liveril"
+      ],
+      "drug_class": "Hepatoprotective supplement",
+      "common_strengths": [
+        "140mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "L-Carnitine",
+      "aliases": [
+        "Carnitor",
+        "Carnisure"
+      ],
+      "drug_class": "Amino acid supplement",
+      "common_strengths": [
+        "500mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Coenzyme Q10",
+      "aliases": [
+        "CoQ10",
+        "UbiQ"
+      ],
+      "drug_class": "Antioxidant supplement",
+      "common_strengths": [
+        "100mg",
+        "300mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Domperidone + Pantoprazole",
+      "aliases": [
+        "Pantocid-DSR"
+      ],
+      "drug_class": "PPI + prokinetic combination",
+      "common_strengths": [
+        "40mg/30mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Metformin + Sitagliptin",
+      "aliases": [
+        "Janumet",
+        "Istamet"
+      ],
+      "drug_class": "DPP-4 inhibitor + biguanide",
+      "common_strengths": [
+        "50mg/500mg",
+        "50mg/1000mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Metformin + Vildagliptin",
+      "aliases": [
+        "Galvus Met",
+        "Zomelis Met"
+      ],
+      "drug_class": "DPP-4 inhibitor + biguanide",
+      "common_strengths": [
+        "50mg/500mg",
+        "50mg/850mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Metformin + Dapagliflozin",
+      "aliases": [
+        "Xigduo",
+        "Oxra-M"
+      ],
+      "drug_class": "SGLT2 inhibitor + biguanide",
+      "common_strengths": [
+        "10mg/500mg",
+        "10mg/1000mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Amisulpride",
+      "aliases": [
+        "Solian",
+        "Amazeo"
+      ],
+      "drug_class": "Substituted benzamide antipsychotic",
+      "common_strengths": [
+        "50mg",
+        "100mg",
+        "200mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Hyoscine",
+      "aliases": [
+        "Buscopan"
+      ],
+      "drug_class": "Antispasmodic",
+      "common_strengths": [
+        "10mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Racecadotril",
+      "aliases": [
+        "Redotil",
+        "Zedott"
+      ],
+      "drug_class": "Enkephalinase inhibitor antidiarrheal",
+      "common_strengths": [
+        "100mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Mosapride",
+      "aliases": [
+        "Moza",
+        "Mosid"
+      ],
+      "drug_class": "Prokinetic 5-HT4 agonist",
+      "common_strengths": [
+        "5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Desloratadine",
+      "aliases": [
+        "Clarinex",
+        "Deslor"
+      ],
+      "drug_class": "Non-sedating antihistamine",
+      "common_strengths": [
+        "5mg"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Oxymetazoline",
+      "aliases": [
+        "Otrivin",
+        "Nasivion",
+        "Afrin"
+      ],
+      "drug_class": "Topical nasal decongestant",
+      "common_strengths": [
+        "0.05%"
+      ],
+      "lasa_pairs": []
+    },
+    {
+      "canonical_name": "Diclofenac + Paracetamol",
+      "aliases": [
+        "Reactin Plus",
+        "Voveran Plus"
+      ],
+      "drug_class": "NSAID + analgesic combination",
+      "common_strengths": [
+        "50mg/325mg"
+      ],
+      "lasa_pairs": []
+    }
+  ]
+}

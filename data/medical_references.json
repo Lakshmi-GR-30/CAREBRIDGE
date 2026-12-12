@@ -1,0 +1,2739 @@
+{
+  "version": "1.0",
+  "disclaimer": "Educational reference only. Does not replace medical advice, diagnosis, or prescribing by a qualified healthcare professional.",
+  "references": [
+    {
+      "canonical_name": "Amoxicillin",
+      "generic_name": "Amoxicillin",
+      "brand_names": [
+        "Amoxil",
+        "Mox"
+      ],
+      "documented_uses": "Penicillin-class antibiotic commonly prescribed for bacterial infections such as ear, throat, sinus, urinary tract, and certain respiratory infections.",
+      "standard_instructions": "Take at evenly spaced intervals as directed. May be taken with or without food. Complete the full prescribed course even if symptoms improve early.",
+      "key_warnings": "Do not use if you have a penicillin allergy. Seek urgent care for rash, hives, facial swelling, breathing difficulty, or severe watery diarrhea.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Paracetamol",
+      "generic_name": "Paracetamol (Acetaminophen)",
+      "brand_names": [
+        "Tylenol",
+        "Crocin",
+        "Dolo",
+        "Dolo 650",
+        "Dolo 500",
+        "Calpol",
+        "Acetaminophen"
+      ],
+      "documented_uses": "Analgesic and antipyretic commonly used for mild-to-moderate pain relief and fever reduction.",
+      "standard_instructions": "Follow the exact dose and spacing on your prescription or label. Check all other cold, flu, or pain products to avoid accidentally doubling acetaminophen/paracetamol.",
+      "key_warnings": "Exceeding the maximum daily limit or combining with heavy alcohol use can cause severe liver injury. Consult a doctor before use if you have liver disease.",
+      "source_name": "MedlinePlus / NHS Medicines A-Z"
+    },
+    {
+      "canonical_name": "Metformin",
+      "generic_name": "Metformin",
+      "brand_names": [
+        "Glucophage",
+        "Glycomet",
+        "Glycomet 500"
+      ],
+      "documented_uses": "First-line oral biguanide medication used alongside diet and exercise to help manage blood sugar levels in type 2 diabetes.",
+      "standard_instructions": "Usually taken with or immediately after meals to reduce stomach upset. Swallow extended-release tablets whole without crushing.",
+      "key_warnings": "Inform your doctor before imaging tests using iodinated contrast dye. Seek medical attention for unusual muscle pain, severe fatigue, dizziness, or breathing trouble (rare risk of lactic acidosis).",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Atorvastatin",
+      "generic_name": "Atorvastatin",
+      "brand_names": [
+        "Lipitor",
+        "Atorva"
+      ],
+      "documented_uses": "Statin medication used to lower LDL cholesterol and triglycerides and reduce cardiovascular event risk.",
+      "standard_instructions": "Typically taken once daily at any consistent time of day, with or without food. Avoid large quantities of grapefruit juice.",
+      "key_warnings": "Report unexplained muscle pain, tenderness, weakness, dark urine, or yellowing of skin/eyes promptly. Not recommended during pregnancy.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Rosuvastatin",
+      "generic_name": "Rosuvastatin",
+      "brand_names": [
+        "Crestor",
+        "Rosuvas"
+      ],
+      "documented_uses": "Statin medication prescribed to manage elevated cholesterol and lower long-term cardiovascular risk.",
+      "standard_instructions": "Usually taken once daily with or without food. Space at least 2 hours apart from aluminum/magnesium antacids if advised.",
+      "key_warnings": "Report unexplained muscle pain or weakness, unusual tiredness, or dark urine. Avoid use during pregnancy.",
+      "source_name": "FDA DailyMed / NHS Medicines A-Z"
+    },
+    {
+      "canonical_name": "Amlodipine",
+      "generic_name": "Amlodipine",
+      "brand_names": [
+        "Norvasc",
+        "Amlong"
+      ],
+      "documented_uses": "Calcium channel blocker used to manage high blood pressure (hypertension) and certain types of chest pain (angina).",
+      "standard_instructions": "Take once daily at roughly the same time each day, with or without food. Rise slowly from sitting or lying positions if you feel lightheaded.",
+      "key_warnings": "May cause ankle swelling, flushing, or dizziness. Do not stop taking abruptly without speaking with your prescriber.",
+      "source_name": "MedlinePlus / NHS Medicines A-Z"
+    },
+    {
+      "canonical_name": "Omeprazole",
+      "generic_name": "Omeprazole",
+      "brand_names": [
+        "Prilosec",
+        "Omez",
+        "Omez 20"
+      ],
+      "documented_uses": "Proton pump inhibitor (PPI) that reduces stomach acid for conditions such as acid reflux (GERD), heartburn, and stomach ulcers.",
+      "standard_instructions": "Best taken 30 to 60 minutes before the first meal of the day. Swallow capsules whole; do not crush or chew.",
+      "key_warnings": "Long-term use may affect magnesium, vitamin B12, or bone fracture risk, and can interact with clopidogrel. Seek care for trouble swallowing, black stools, or persistent vomiting.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Pantoprazole",
+      "generic_name": "Pantoprazole",
+      "brand_names": [
+        "Protonix",
+        "Pantocid",
+        "Pan",
+        "Pan 40"
+      ],
+      "documented_uses": "Proton pump inhibitor (PPI) used to reduce excess stomach acid in erosive esophagitis, GERD, and ulcer protection.",
+      "standard_instructions": "Usually taken once daily before a meal (typically breakfast). Swallow delayed-release tablets whole without splitting or chewing.",
+      "key_warnings": "Seek medical advice if symptoms persist or if you experience severe diarrhea, unexplained weight loss, or black/tarry stools.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Azithromycin",
+      "generic_name": "Azithromycin",
+      "brand_names": [
+        "Zithromax",
+        "Azithral",
+        "Azee",
+        "Azithral 500"
+      ],
+      "documented_uses": "Macrolide antibiotic used for specific bacterial respiratory, skin, ear, and sinus infections.",
+      "standard_instructions": "Take once daily as prescribed and complete the full course. Oral tablets may generally be taken with or without food.",
+      "key_warnings": "Can affect heart rhythm (QT prolongation) in susceptible patients or when combined with certain medicines. Seek urgent care for palpitations, fainting, or severe allergic skin reactions.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Ciprofloxacin",
+      "generic_name": "Ciprofloxacin",
+      "brand_names": [
+        "Cipro",
+        "Ciplox"
+      ],
+      "documented_uses": "Fluoroquinolone antibiotic reserved for susceptible bacterial infections such as complicated urinary tract or specific systemic infections.",
+      "standard_instructions": "Take with plenty of water. Separate by at least 2 hours before or 6 hours after calcium, iron, zinc supplements, dairy-heavy meals alone, or antacids.",
+      "key_warnings": "Carries warnings for tendon inflammation/rupture (especially with corticosteroids), nerve symptoms, and blood sugar swings. Stop and contact a doctor immediately if tendon pain occurs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Cetirizine",
+      "generic_name": "Cetirizine",
+      "brand_names": [
+        "Zyrtec",
+        "Cetzine",
+        "Okacet"
+      ],
+      "documented_uses": "Second-generation antihistamine used to relieve allergy symptoms such as sneezing, runny nose, itchy eyes, and hives.",
+      "standard_instructions": "Usually taken once daily with or without food. Assess how it affects alertness before driving.",
+      "key_warnings": "Although less sedating than older antihistamines, mild drowsiness can still occur, especially when combined with alcohol or sedatives.",
+      "source_name": "MedlinePlus / NHS Medicines A-Z"
+    },
+    {
+      "canonical_name": "Losartan",
+      "generic_name": "Losartan",
+      "brand_names": [
+        "Cozaar",
+        "Losar"
+      ],
+      "documented_uses": "Angiotensin II receptor blocker (ARB) used to treat high blood pressure, protect kidneys in diabetic nephropathy, and lower stroke risk.",
+      "standard_instructions": "Take once or twice daily as prescribed, at consistent times each day, with or without food.",
+      "key_warnings": "Must not be used during pregnancy. Avoid potassium supplements or salt substitutes unless approved by your doctor, and check before using regular NSAIDs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Lisinopril",
+      "generic_name": "Lisinopril",
+      "brand_names": [
+        "Prinivil",
+        "Zestril"
+      ],
+      "documented_uses": "ACE inhibitor prescribed for high blood pressure, heart failure, and post-heart-attack cardiovascular protection.",
+      "standard_instructions": "Take once daily at the same time each day, with or without food. Stay adequately hydrated unless on fluid restriction.",
+      "key_warnings": "Do not use during pregnancy. Seek immediate emergency care for swelling of the face, lips, tongue, or throat (angioedema). Report persistent dry cough or dizziness.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Ibuprofen",
+      "generic_name": "Ibuprofen",
+      "brand_names": [
+        "Advil",
+        "Motrin",
+        "Brufen"
+      ],
+      "documented_uses": "Nonsteroidal anti-inflammatory drug (NSAID) used to reduce pain, inflammation, and fever.",
+      "standard_instructions": "Take with food or milk to minimize stomach irritation, using the lowest effective dose for the shortest necessary duration.",
+      "key_warnings": "Increases risk of stomach ulcers, gastrointestinal bleeding, kidney injury, and cardiovascular events, especially when combined with blood thinners, aspirin, or steroids.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Aspirin",
+      "generic_name": "Aspirin",
+      "brand_names": [
+        "Ecosprin",
+        "Disprin",
+        "Ecosprin 75"
+      ],
+      "documented_uses": "Salicylate medication used at low doses as an antiplatelet to prevent blood clots and at higher doses for pain or fever.",
+      "standard_instructions": "Take with water or food as directed. Do not crush enteric-coated tablets unless instructed.",
+      "key_warnings": "Increases bleeding risk (stomach bleeding, bruising). Avoid combining with other blood thinners or NSAIDs without doctor guidance. Do not give to children/teens with viral illness due to Reye syndrome risk.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Levothyroxine",
+      "generic_name": "Levothyroxine",
+      "brand_names": [
+        "Synthroid",
+        "Eltroxin",
+        "Thyronorm"
+      ],
+      "documented_uses": "Synthetic thyroid hormone used to treat hypothyroidism (underactive thyroid).",
+      "standard_instructions": "Take on an empty stomach with a full glass of water 30 to 60 minutes before breakfast. Separate by 4 hours from calcium, iron, or antacids.",
+      "key_warnings": "Keep brand/formulation consistent unless your doctor adjusts lab monitoring. Report rapid heartbeat, chest pain, tremors, or unusual sweating.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Salbutamol",
+      "generic_name": "Salbutamol (Albuterol)",
+      "brand_names": [
+        "Ventolin",
+        "Asthalin",
+        "ProAir"
+      ],
+      "documented_uses": "Short-acting bronchodilator used for quick relief of wheezing, shortness of breath, and bronchospasm in asthma or COPD.",
+      "standard_instructions": "Inhale the prescribed number of puffs as needed or before exercise; shake inhaler well and rinse mouth if also using steroid inhalers.",
+      "key_warnings": "Seek urgent emergency care if breathing does not improve after rescue doses or if you need your rescue inhaler noticeably more often.",
+      "source_name": "NHS Medicines A-Z / MedlinePlus"
+    },
+    {
+      "canonical_name": "Clopidogrel",
+      "generic_name": "Clopidogrel",
+      "brand_names": [
+        "Plavix",
+        "Clopilet"
+      ],
+      "documented_uses": "Antiplatelet medicine used to prevent dangerous blood clots after heart attacks, strokes, or coronary stent placement.",
+      "standard_instructions": "Take once daily at the same time each day, with or without food. Never stop taking it without consulting your cardiologist or prescribing doctor.",
+      "key_warnings": "Increases bleeding risk. Inform all doctors/dentists before procedures, and check with your pharmacist before taking omeprazole or NSAIDs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Montelukast",
+      "generic_name": "Montelukast",
+      "brand_names": [
+        "Singulair",
+        "Montair"
+      ],
+      "documented_uses": "Leukotriene receptor antagonist used for ongoing asthma control and prevention of exercise-induced bronchospasm or allergic rhinitis.",
+      "standard_instructions": "Usually taken once daily in the evening, with or without food. This is a maintenance medicine and does not relieve sudden asthma attacks.",
+      "key_warnings": "Contact your doctor promptly if you notice mood or behavior changes (agitation, vivid dreams, anxiety, or depression).",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Gabapentin",
+      "generic_name": "Gabapentin",
+      "brand_names": [
+        "Neurontin",
+        "Gabantin"
+      ],
+      "documented_uses": "Prescription medication used to manage nerve pain (neuropathic pain) and certain seizure disorders.",
+      "standard_instructions": "Take exactly as scheduled, with or without food. Do not stop taking abruptly, as sudden discontinuation can trigger withdrawal or seizures.",
+      "key_warnings": "May cause dizziness, drowsiness, or breathing depression when combined with opioids or other sedatives. Use caution when driving.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Celebrex",
+      "generic_name": "Celecoxib",
+      "brand_names": [
+        "Celebrex"
+      ],
+      "documented_uses": "COX-2 selective NSAID used to relieve joint inflammation and pain in arthritis or acute pain conditions.",
+      "standard_instructions": "Take with food or water as prescribed. Confirm the exact name on the bottle because Celebrex looks and sounds similar to Celexa.",
+      "key_warnings": "LASA alert (Celebrex vs. Celexa). Carries NSAID warnings for cardiovascular events, blood pressure elevation, kidney strain, and stomach bleeding.",
+      "source_name": "FDA DailyMed / ISMP LASA List"
+    },
+    {
+      "canonical_name": "Celexa",
+      "generic_name": "Citalopram",
+      "brand_names": [
+        "Celexa"
+      ],
+      "documented_uses": "Selective serotonin reuptake inhibitor (SSRI) antidepressant prescribed for depression and related mood conditions.",
+      "standard_instructions": "Usually taken once daily, morning or evening, with or without food. Do not stop abruptly without medical supervision.",
+      "key_warnings": "LASA alert (Celexa vs. Celebrex). Monitor for serotonin syndrome when combined with tramadol or trazodone, and avoid exceeding maximum daily doses due to heart rhythm (QT) risk.",
+      "source_name": "FDA DailyMed / ISMP LASA List"
+    },
+    {
+      "canonical_name": "Hydroxyzine",
+      "generic_name": "Hydroxyzine",
+      "brand_names": [
+        "Atarax",
+        "Vistaril"
+      ],
+      "documented_uses": "Antihistamine prescribed for itching, allergic skin reactions, or short-term anxiety relief.",
+      "standard_instructions": "Take as directed; avoid alcohol and sedating medications while taking it. Verify bottle spelling against Hydralazine.",
+      "key_warnings": "LASA alert (Hydroxyzine vs. Hydralazine). Causes drowsiness and can prolong QT interval in high-risk patients.",
+      "source_name": "FDA DailyMed / ISMP LASA List"
+    },
+    {
+      "canonical_name": "Hydralazine",
+      "generic_name": "Hydralazine",
+      "brand_names": [
+        "Apresoline"
+      ],
+      "documented_uses": "Direct-acting vasodilator prescribed to lower high blood pressure and manage certain heart failure regimens.",
+      "standard_instructions": "Take consistently at prescribed intervals, usually with food. Stand up slowly to reduce dizziness. Verify bottle spelling against Hydroxyzine.",
+      "key_warnings": "LASA alert (Hydralazine vs. Hydroxyzine). Report rapid heartbeat, chest pain, joint aches, or numbness/tingling.",
+      "source_name": "MedlinePlus / ISMP LASA List"
+    },
+    {
+      "canonical_name": "Prednisone",
+      "generic_name": "Prednisone",
+      "brand_names": [
+        "Deltasone"
+      ],
+      "documented_uses": "Oral corticosteroid used to reduce severe inflammation or calm overactive immune responses.",
+      "standard_instructions": "Take with food or milk, usually in the morning, and follow tapering schedules exactly without stopping suddenly.",
+      "key_warnings": "LASA alert (Prednisone vs. Prednisolone). Can raise blood sugar, blood pressure, infection risk, and stomach ulcer risk (especially with NSAIDs).",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Prednisolone",
+      "generic_name": "Prednisolone",
+      "brand_names": [
+        "Omnipred",
+        "Wysolone"
+      ],
+      "documented_uses": "Active oral corticosteroid used for inflammatory, allergic, and autoimmune conditions.",
+      "standard_instructions": "Take with food and adhere strictly to any tapering instructions from your physician.",
+      "key_warnings": "LASA alert (Prednisolone vs. Prednisone). Avoid abrupt stopping after prolonged use and watch for stomach irritation or blood sugar elevations.",
+      "source_name": "MedlinePlus / NHS Medicines A-Z"
+    },
+    {
+      "canonical_name": "Metronidazole",
+      "generic_name": "Metronidazole",
+      "brand_names": [
+        "Flagyl"
+      ],
+      "documented_uses": "Antibiotic and antiprotozoal medicine used for anaerobic bacterial and parasitic infections.",
+      "standard_instructions": "Complete the full prescribed course. Strictly avoid alcohol during treatment and for at least 48 to 72 hours afterward.",
+      "key_warnings": "LASA alert (Metronidazole vs. Metformin). Combining with alcohol can trigger severe nausea, vomiting, flushing, and cramps.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Tramadol",
+      "generic_name": "Tramadol",
+      "brand_names": [
+        "Ultram"
+      ],
+      "documented_uses": "Prescription centrally acting opioid analgesic used for moderate to moderately severe pain when non-opioid options are insufficient.",
+      "standard_instructions": "Take only the exact prescribed dose; never crush or exceed daily limits. Avoid alcohol and sedatives.",
+      "key_warnings": "LASA alert (Tramadol vs. Trazodone). Carries risks of respiratory depression, dependence, seizures, and serotonin syndrome when combined with SSRIs.",
+      "source_name": "FDA DailyMed / ISMP LASA List"
+    },
+    {
+      "canonical_name": "Trazodone",
+      "generic_name": "Trazodone",
+      "brand_names": [
+        "Desyrel"
+      ],
+      "documented_uses": "Serotonin modulator antidepressant commonly prescribed for depression and sometimes off-label for insomnia.",
+      "standard_instructions": "Take shortly after a meal or light snack, often at bedtime if prescribed once daily. Rise slowly to avoid dizziness.",
+      "key_warnings": "LASA alert (Trazodone vs. Tramadol). Combining with SSRIs increases serotonin syndrome risk; seek urgent care for prolonged painful erections or fainting.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Glipizide",
+      "generic_name": "Glipizide",
+      "brand_names": [
+        "Glucotrol"
+      ],
+      "documented_uses": "Sulfonylurea oral diabetes medication used alongside diet and exercise to lower blood sugar in type 2 diabetes.",
+      "standard_instructions": "Usually taken 30 minutes before breakfast or meals as directed. Verify bottle spelling against Glyburide.",
+      "key_warnings": "LASA alert (Glipizide vs. Glyburide). Can cause low blood sugar (hypoglycemia), especially if meals are skipped.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Glyburide",
+      "generic_name": "Glyburide (Glibenclamide)",
+      "brand_names": [
+        "DiaBeta"
+      ],
+      "documented_uses": "Sulfonylurea oral medication prescribed to stimulate insulin release and lower blood sugar in type 2 diabetes.",
+      "standard_instructions": "Take with breakfast or the first main meal as prescribed. Verify bottle spelling against Glipizide.",
+      "key_warnings": "LASA alert (Glyburide vs. Glipizide). Carries a higher risk of prolonged low blood sugar, particularly in older adults or kidney impairment.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Doxycycline",
+      "generic_name": "Doxycycline",
+      "brand_names": [
+        "Vibramycin",
+        "Doxt"
+      ],
+      "documented_uses": "Tetracycline-class antibiotic used for respiratory, skin, urinary, and tick-borne bacterial infections.",
+      "standard_instructions": "Take with a full glass of water and remain upright for at least 30 minutes afterward to prevent throat irritation. Avoid lying down right after dosing.",
+      "key_warnings": "Increases sun sensitivity (sunburn risk). Separate from calcium, iron, or aluminum/magnesium antacids by at least 2 hours. Avoid during pregnancy.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Cephalexin",
+      "generic_name": "Cephalexin",
+      "brand_names": [
+        "Keflex",
+        "Phexin"
+      ],
+      "documented_uses": "First-generation cephalosporin antibiotic used for skin, respiratory, ear, bone, and urinary tract bacterial infections.",
+      "standard_instructions": "Take at evenly spaced intervals with or without food and complete the entire prescribed course.",
+      "key_warnings": "Inform your doctor if you have a penicillin or cephalosporin allergy. Seek care for rash, breathing difficulty, or severe watery diarrhea.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Levofloxacin",
+      "generic_name": "Levofloxacin",
+      "brand_names": [
+        "Levaquin",
+        "Levomac"
+      ],
+      "documented_uses": "Fluoroquinolone antibiotic reserved for susceptible bacterial pneumonia, sinus, skin, or complicated urinary infections.",
+      "standard_instructions": "Take once daily with plenty of water; separate by at least 2 hours from antacids, iron, calcium, or zinc supplements.",
+      "key_warnings": "Carries FDA warnings for tendon inflammation/rupture, nerve symptoms, and blood sugar fluctuations. Stop and contact a doctor if tendon pain develops.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Sucralfate",
+      "generic_name": "Sucralfate",
+      "brand_names": [
+        "Carafate",
+        "Sucrafil"
+      ],
+      "documented_uses": "Mucosal protectant that forms a protective barrier over stomach and duodenal ulcers.",
+      "standard_instructions": "Take on an empty stomach (1 hour before or 2 hours after meals). Space at least 2 hours apart from other oral medicines.",
+      "key_warnings": "Can reduce absorption of several other drugs (such as doxycycline, ciprofloxacin, and levothyroxine) if taken together. May cause constipation.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Famotidine",
+      "generic_name": "Famotidine",
+      "brand_names": [
+        "Pepcid",
+        "Famocid"
+      ],
+      "documented_uses": "H2-receptor blocker used to reduce stomach acid for heartburn, acid reflux (GERD), and ulcers.",
+      "standard_instructions": "May be taken once or twice daily with or without food, or 15\u201360 minutes before foods that trigger heartburn.",
+      "key_warnings": "Seek medical evaluation for trouble swallowing, vomiting blood, black stools, or persistent heartburn lasting more than 2 weeks.",
+      "source_name": "MedlinePlus / NHS Medicines A-Z"
+    },
+    {
+      "canonical_name": "Domperidone",
+      "generic_name": "Domperidone",
+      "brand_names": [
+        "Motilium",
+        "Domstal"
+      ],
+      "documented_uses": "Prokinetic and antiemetic medication used for short-term relief of nausea, vomiting, and upper GI fullness.",
+      "standard_instructions": "Typically taken 15 to 30 minutes before meals using the lowest effective dose for the shortest duration.",
+      "key_warnings": "Avoid in patients with certain heart rhythm (QT prolongation) risks or liver impairment, and check interactions with drugs like azithromycin.",
+      "source_name": "NHS Medicines A-Z / EMA Safety Guidance"
+    },
+    {
+      "canonical_name": "Ondansetron",
+      "generic_name": "Ondansetron",
+      "brand_names": [
+        "Zofran",
+        "Emeset"
+      ],
+      "documented_uses": "Antiemetic (5-HT3 blocker) used to prevent and treat nausea and vomiting.",
+      "standard_instructions": "Take as prescribed with or without food. Allow orally disintegrating tablets to dissolve gently on the tongue.",
+      "key_warnings": "Can cause headache or constipation, and may prolong the heart's QT interval when combined with other QT-prolonging medicines.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Furosemide",
+      "generic_name": "Furosemide",
+      "brand_names": [
+        "Lasix",
+        "Frusenex"
+      ],
+      "documented_uses": "Loop diuretic ('water pill') used to treat fluid retention (edema) and high blood pressure.",
+      "standard_instructions": "Usually taken in the morning (or morning and early afternoon) to avoid nighttime urination.",
+      "key_warnings": "Can cause dehydration and low potassium/sodium levels. Report muscle cramps, severe dizziness, or fainting.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Telmisartan",
+      "generic_name": "Telmisartan",
+      "brand_names": [
+        "Micardis",
+        "Telma"
+      ],
+      "documented_uses": "Angiotensin II receptor blocker (ARB) prescribed for high blood pressure and cardiovascular risk reduction.",
+      "standard_instructions": "Take once daily at the same time each day, with or without food.",
+      "key_warnings": "Must not be used during pregnancy. Avoid potassium supplements without medical approval and monitor kidney function if combined with NSAIDs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Carvedilol",
+      "generic_name": "Carvedilol",
+      "brand_names": [
+        "Coreg",
+        "Carloc"
+      ],
+      "documented_uses": "Beta-blocker prescribed for high blood pressure, heart failure, and post-heart-attack management.",
+      "standard_instructions": "Take with food to slow absorption and reduce dizziness. Do not stop taking abruptly.",
+      "key_warnings": "May cause dizziness, fatigue, or slow heart rate, and can mask early signs of low blood sugar in diabetes.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Metoprolol",
+      "generic_name": "Metoprolol",
+      "brand_names": [
+        "Lopressor",
+        "Toprol",
+        "Betaloc"
+      ],
+      "documented_uses": "Selective beta-1 blocker used for high blood pressure, angina, heart rate control, and heart failure.",
+      "standard_instructions": "Take with or immediately after a meal at consistent daily times. Never stop abruptly without doctor guidance.",
+      "key_warnings": "Stopping suddenly can worsen chest pain or raise heart attack risk. Report very slow heart rate, severe dizziness, or shortness of breath.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Naproxen",
+      "generic_name": "Naproxen",
+      "brand_names": [
+        "Aleve",
+        "Naprosyn"
+      ],
+      "documented_uses": "Nonsteroidal anti-inflammatory drug (NSAID) used for arthritis, musculoskeletal pain, inflammation, and fever.",
+      "standard_instructions": "Take with food, milk, or a full glass of water to reduce stomach irritation, at the lowest effective dose.",
+      "key_warnings": "Increases risk of stomach bleeding, ulcers, kidney injury, and blood pressure elevation; avoid combining with warfarin or other NSAIDs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Warfarin",
+      "generic_name": "Warfarin",
+      "brand_names": [
+        "Coumadin",
+        "Warf"
+      ],
+      "documented_uses": "Oral anticoagulant ('blood thinner') used to prevent and treat dangerous blood clots such as DVT, pulmonary embolism, or stroke risk in atrial fibrillation.",
+      "standard_instructions": "Take once daily at the exact same time each day, keep dietary vitamin K intake consistent, and attend all INR blood test appointments.",
+      "key_warnings": "High bleeding risk and many drug/food interactions. Seek urgent medical care for unusual bruising, pink/red urine, black stools, or prolonged bleeding.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Clonidine",
+      "generic_name": "Clonidine",
+      "brand_names": [
+        "Catapres",
+        "Arkamin"
+      ],
+      "documented_uses": "Central alpha-2 agonist used to treat high blood pressure and certain other clinician-directed conditions.",
+      "standard_instructions": "Take consistently as directed and never stop abruptly. Confirm bottle spelling against Clonazepam.",
+      "key_warnings": "LASA alert (Clonidine vs. Clonazepam). Abruptly stopping can cause dangerous rebound high blood pressure.",
+      "source_name": "FDA DailyMed / ISMP LASA List"
+    },
+    {
+      "canonical_name": "Clonazepam",
+      "generic_name": "Clonazepam",
+      "brand_names": [
+        "Klonopin",
+        "Rivotril"
+      ],
+      "documented_uses": "Benzodiazepine prescribed for seizure disorders and panic disorder.",
+      "standard_instructions": "Take strictly as prescribed; avoid alcohol and sedatives, and do not stop abruptly. Confirm bottle spelling against Clonidine.",
+      "key_warnings": "LASA alert (Clonazepam vs. Clonidine). Carries risks of sedation, dependence, and breathing depression when combined with opioids.",
+      "source_name": "FDA DailyMed / ISMP LASA List"
+    },
+    {
+      "canonical_name": "Augmentin",
+      "generic_name": "Amoxicillin + Clavulanic Acid",
+      "brand_names": [
+        "Augmentin 625",
+        "Clavam",
+        "Moxikind-CV",
+        "Amoxiclav"
+      ],
+      "documented_uses": "Combination antibiotic prescribed for bacterial sinus, ear, throat, respiratory, skin, and urinary infections.",
+      "standard_instructions": "Take at the start of a meal to reduce stomach upset and complete the full prescribed course.",
+      "key_warnings": "Do not take if allergic to penicillin or cephalosporins; report rash, hives, or severe diarrhea promptly.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Pan-D",
+      "generic_name": "Pantoprazole + Domperidone",
+      "brand_names": [
+        "Pan D",
+        "Pantocid-D",
+        "Pantop-D",
+        "Pantocid DSR"
+      ],
+      "documented_uses": "Combination medicine used for acid reflux (GERD), heartburn, gastritis, and associated nausea or bloating.",
+      "standard_instructions": "Take once daily on an empty stomach 30\u201360 minutes before breakfast; swallow sustained-release capsules whole.",
+      "key_warnings": "Avoid exceeding recommended duration; check with your doctor if you have heart rhythm issues.",
+      "source_name": "CDSCO / NHS Guidance"
+    },
+    {
+      "canonical_name": "Montair LC",
+      "generic_name": "Montelukast + Levocetirizine",
+      "brand_names": [
+        "Montair-LC",
+        "Montek LC",
+        "Telekast-L"
+      ],
+      "documented_uses": "Used to relieve allergic rhinitis symptoms (sneezing, runny/blocked nose, watery eyes) and support airway allergy control.",
+      "standard_instructions": "Usually taken once daily in the evening, with or without food.",
+      "key_warnings": "May cause mild drowsiness; report unusual mood or sleep changes promptly.",
+      "source_name": "MedlinePlus / Clinical Reference"
+    },
+    {
+      "canonical_name": "Combiflam",
+      "generic_name": "Ibuprofen + Paracetamol",
+      "brand_names": [
+        "Ibugesic Plus",
+        "Flexon"
+      ],
+      "documented_uses": "Dual pain-reliever and fever reducer used for acute musculoskeletal pain, toothache, headache, and fever.",
+      "standard_instructions": "Take after food or milk to prevent stomach irritation, and avoid taking extra paracetamol/ibuprofen products alongside it.",
+      "key_warnings": "Carries both stomach/kidney NSAID risks and paracetamol liver-limit warnings; avoid alcohol.",
+      "source_name": "MedlinePlus / CDSCO"
+    },
+    {
+      "canonical_name": "Allegra",
+      "generic_name": "Fexofenadine",
+      "brand_names": [
+        "Fexofenadine",
+        "Allegra 120",
+        "Allegra 180",
+        "Fexova"
+      ],
+      "documented_uses": "Second-generation antihistamine for seasonal allergies, sneezing, itching, and chronic hives.",
+      "standard_instructions": "Take with water; avoid fruit juices (orange, apple, grapefruit) near dosing as they reduce absorption.",
+      "key_warnings": "Usually non-drowsy; check with your doctor in severe kidney impairment.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Shelcal",
+      "generic_name": "Calcium Carbonate + Vitamin D3",
+      "brand_names": [
+        "Shelcal 500",
+        "Gemcal",
+        "Cipcal"
+      ],
+      "documented_uses": "Calcium and vitamin D3 supplement used to support bone strength and treat or prevent calcium/vitamin D deficiency.",
+      "standard_instructions": "Take with or right after a meal for better absorption; space at least 2\u20134 hours away from thyroid, iron, or fluoroquinolone medicines.",
+      "key_warnings": "Excessive calcium supplementation can cause constipation or kidney stones; stay hydrated.",
+      "source_name": "NIH ODS / MedlinePlus"
+    },
+    {
+      "canonical_name": "Calcium + Vitamin D3",
+      "generic_name": "Calcium Carbonate + Vitamin D3",
+      "brand_names": [
+        "Shelcal",
+        "Cipcal",
+        "Gemcal"
+      ],
+      "documented_uses": "Fixed-dose calcium and vitamin D3 supplement used to support bone health and prevent or treat calcium and vitamin D deficiency.",
+      "standard_instructions": "Take once daily (commonly at night or after a meal) as prescribed; space at least 2\u20134 hours apart from thyroid, iron, or fluoroquinolone medicines.",
+      "key_warnings": "Stay adequately hydrated; excessive calcium intake can cause constipation or kidney stones.",
+      "source_name": "NIH ODS / MedlinePlus"
+    },
+    {
+      "canonical_name": "Limcee",
+      "generic_name": "Ascorbic Acid (Vitamin C)",
+      "brand_names": [
+        "Vitamin C",
+        "Celin",
+        "Limcee 500"
+      ],
+      "documented_uses": "Vitamin C supplement used to prevent or correct vitamin C deficiency and support tissue repair and iron absorption.",
+      "standard_instructions": "Chew or swallow as directed on the label, with or without food.",
+      "key_warnings": "Very high doses may cause stomach upset or increase kidney stone risk in susceptible individuals.",
+      "source_name": "NIH ODS / MedlinePlus"
+    },
+    {
+      "canonical_name": "Neurobion",
+      "generic_name": "Vitamin B1 + B6 + B12",
+      "brand_names": [
+        "Neurobion Forte",
+        "Polybion",
+        "Vitamin B-Complex"
+      ],
+      "documented_uses": "B-complex vitamin supplement (thiamine, pyridoxine, cyanocobalamin) used to address B-vitamin deficiencies and support nerve health.",
+      "standard_instructions": "Swallow whole with water after a meal unless otherwise instructed.",
+      "key_warnings": "Report persistent numbness/tingling; very high long-term vitamin B6 intake should be monitored.",
+      "source_name": "NIH ODS / Clinical Reference"
+    },
+    {
+      "canonical_name": "Cefixime",
+      "generic_name": "Cefixime",
+      "brand_names": [
+        "Zifi",
+        "Taxim-O",
+        "Suprax",
+        "Cefixime 200"
+      ],
+      "documented_uses": "Oral cephalosporin antibiotic used for respiratory, ear, throat, and uncomplicated urinary tract infections.",
+      "standard_instructions": "Take with or without food and complete the entire prescribed duration.",
+      "key_warnings": "Avoid if you have a severe cephalosporin or penicillin allergy; report severe diarrhea or rash.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Cefpodoxime",
+      "generic_name": "Cefpodoxime",
+      "brand_names": [
+        "Cepodem",
+        "Monocef-O",
+        "Vantin"
+      ],
+      "documented_uses": "Antibiotic prescribed for bacterial bronchitis, sinusitis, throat, skin, and urinary infections.",
+      "standard_instructions": "Tablets are best absorbed with food; complete the full course.",
+      "key_warnings": "Inform your prescriber of beta-lactam allergies; separate from strong antacids if advised.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Cefuroxime",
+      "generic_name": "Cefuroxime",
+      "brand_names": [
+        "Ceftum",
+        "Zinnat",
+        "Ceftin"
+      ],
+      "documented_uses": "Antibiotic used for bacterial respiratory, ear, sinus, skin, and urinary tract infections.",
+      "standard_instructions": "Take after a meal to maximize absorption and finish the full prescribed course.",
+      "key_warnings": "Watch for allergic rash or persistent watery diarrhea.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Ofloxacin",
+      "generic_name": "Ofloxacin",
+      "brand_names": [
+        "Oflox",
+        "Zanocin",
+        "Floxin"
+      ],
+      "documented_uses": "Fluoroquinolone antibiotic used for susceptible urinary, respiratory, and gastrointestinal bacterial infections.",
+      "standard_instructions": "Take with water; separate by at least 2 hours from antacids, calcium, iron, or zinc.",
+      "key_warnings": "Carries fluoroquinolone warnings for tendon pain/rupture, nerve irritation, and blood sugar changes.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Norfloxacin",
+      "generic_name": "Norfloxacin",
+      "brand_names": [
+        "Norflox",
+        "Noroxin"
+      ],
+      "documented_uses": "Antibiotic commonly used for uncomplicated urinary tract and certain gastrointestinal infections.",
+      "standard_instructions": "Take on an empty stomach with plenty of water, 1 hour before or 2 hours after meals/dairy.",
+      "key_warnings": "Stop and contact a doctor if tendon pain or swelling occurs; avoid excessive sun exposure.",
+      "source_name": "MedlinePlus / Clinical Reference"
+    },
+    {
+      "canonical_name": "Clarithromycin",
+      "generic_name": "Clarithromycin",
+      "brand_names": [
+        "Claribid",
+        "Biaxin",
+        "Klacid"
+      ],
+      "documented_uses": "Macrolide antibiotic prescribed for respiratory infections, skin infections, and H. pylori eradication regimens.",
+      "standard_instructions": "Take at evenly spaced intervals with or without food (extended-release with food).",
+      "key_warnings": "Has significant drug interactions (statins, warfarin, QT-prolonging drugs); verify all active medicines.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Erythromycin",
+      "generic_name": "Erythromycin",
+      "brand_names": [
+        "Althrocin",
+        "Erythrocin"
+      ],
+      "documented_uses": "Macrolide antibiotic used for bacterial respiratory and skin infections, often in penicillin-allergic patients.",
+      "standard_instructions": "Take with food if stomach upset occurs and finish the full course.",
+      "key_warnings": "Can cause stomach cramping and interact with statins, warfarin, and heart-rhythm drugs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Clindamycin",
+      "generic_name": "Clindamycin",
+      "brand_names": [
+        "Dalacin",
+        "Dalacin C",
+        "Cleocin"
+      ],
+      "documented_uses": "Antibiotic used for serious dental, skin, soft-tissue, and anaerobic bacterial infections.",
+      "standard_instructions": "Take with a full glass of water and stay upright for 30 minutes to prevent throat irritation.",
+      "key_warnings": "Carries an elevated risk of C. difficile-associated severe watery diarrhea; seek care promptly if it occurs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Nitrofurantoin",
+      "generic_name": "Nitrofurantoin",
+      "brand_names": [
+        "Furadantin",
+        "Martifur",
+        "Macrobid"
+      ],
+      "documented_uses": "Antibiotic concentrated in urine specifically to treat or prevent uncomplicated urinary tract infections.",
+      "standard_instructions": "Take with food or milk to improve absorption and minimize nausea.",
+      "key_warnings": "Avoid in severe kidney impairment; report persistent cough, chest tightness, or numbness.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Linezolid",
+      "generic_name": "Linezolid",
+      "brand_names": [
+        "Lizolid",
+        "Zyvox"
+      ],
+      "documented_uses": "Reserved antibiotic used for resistant Gram-positive bacterial infections such as MRSA skin or lung infections.",
+      "standard_instructions": "Take every 12 hours as directed; complete the exact prescribed course.",
+      "key_warnings": "Can interact with SSRIs (serotonin syndrome) and high-tyramine foods; prolonged use requires blood count monitoring.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Fluconazole",
+      "generic_name": "Fluconazole",
+      "brand_names": [
+        "Forcan",
+        "Diflucan",
+        "Zocon"
+      ],
+      "documented_uses": "Oral antifungal medication used for yeast (Candida) infections and systemic fungal infections.",
+      "standard_instructions": "Take with or without food exactly as scheduled (often a single dose or weekly/daily regimen).",
+      "key_warnings": "Can interact with warfarin, statins, and QT-prolonging medications; report yellowing of skin/eyes.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Itraconazole",
+      "generic_name": "Itraconazole",
+      "brand_names": [
+        "Canditral",
+        "Sporanox",
+        "Itaspor"
+      ],
+      "documented_uses": "Antifungal prescribed for nail, skin, and systemic fungal infections.",
+      "standard_instructions": "Take capsules immediately after a full meal; avoid acid-reducing drugs unless directed.",
+      "key_warnings": "Has numerous drug interactions and carries heart failure and liver warnings.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Acyclovir",
+      "generic_name": "Acyclovir",
+      "brand_names": [
+        "Zovirax",
+        "Acivir"
+      ],
+      "documented_uses": "Antiviral medicine used to treat herpes simplex, shingles (herpes zoster), and chickenpox.",
+      "standard_instructions": "Start as early as possible and drink plenty of water while taking it.",
+      "key_warnings": "Maintain good hydration to protect kidneys; dose adjustment may be required in kidney disease.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Valacyclovir",
+      "generic_name": "Valacyclovir",
+      "brand_names": [
+        "Valcivir",
+        "Valtrex"
+      ],
+      "documented_uses": "Antiviral used for shingles, cold sores, and genital herpes outbreaks.",
+      "standard_instructions": "Take with or without food and stay well hydrated.",
+      "key_warnings": "Report confusion, reduced urination, or severe dizziness, especially in older adults or kidney disease.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Albendazole",
+      "generic_name": "Albendazole",
+      "brand_names": [
+        "Zentel",
+        "Albenza",
+        "Bandy"
+      ],
+      "documented_uses": "Anti-worm medication used to treat intestinal and tissue parasitic worm infections.",
+      "standard_instructions": "Often taken with a meal (especially containing a little fat) as a single dose or short course.",
+      "key_warnings": "Avoid during pregnancy; multi-day courses require liver enzyme and blood count monitoring.",
+      "source_name": "FDA DailyMed / WHO"
+    },
+    {
+      "canonical_name": "Ivermectin",
+      "generic_name": "Ivermectin",
+      "brand_names": [
+        "Ivecop",
+        "Stromectol",
+        "Ivermectol"
+      ],
+      "documented_uses": "Antiparasitic medication prescribed for strongyloidiasis, scabies, and other parasitic infestations.",
+      "standard_instructions": "Usually taken on an empty stomach with water unless your doctor instructs otherwise.",
+      "key_warnings": "Use strictly for confirmed parasitic indications at the exact weight-based dose.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Rifaximin",
+      "generic_name": "Rifaximin",
+      "brand_names": [
+        "Rifagut",
+        "Xifaxan"
+      ],
+      "documented_uses": "Locally acting intestinal antibiotic used for traveler's diarrhea, IBS-D, and hepatic encephalopathy.",
+      "standard_instructions": "Take with or without food exactly as prescribed.",
+      "key_warnings": "Seek medical care if diarrhea is accompanied by fever or bloody stools.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Diclofenac",
+      "generic_name": "Diclofenac",
+      "brand_names": [
+        "Voveran",
+        "Voltaren",
+        "Reactin"
+      ],
+      "documented_uses": "Nonsteroidal anti-inflammatory drug used for arthritis, joint/back pain, and post-injury inflammation.",
+      "standard_instructions": "Take with food or milk; swallow enteric-coated or extended-release tablets whole.",
+      "key_warnings": "Carries stomach bleeding, ulcer, kidney, and cardiovascular risks; avoid combining with other NSAIDs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Aceclofenac",
+      "generic_name": "Aceclofenac",
+      "brand_names": [
+        "Zerodol",
+        "Hifenac",
+        "Aceclo"
+      ],
+      "documented_uses": "NSAID widely prescribed for osteoarthritis, rheumatoid arthritis, and acute musculoskeletal pain.",
+      "standard_instructions": "Take after food with water to minimize stomach irritation.",
+      "key_warnings": "Avoid in active stomach ulcers, severe kidney/liver disease, or with other NSAIDs/anticoagulants.",
+      "source_name": "NHS / Clinical Reference"
+    },
+    {
+      "canonical_name": "Etoricoxib",
+      "generic_name": "Etoricoxib",
+      "brand_names": [
+        "Nucoxia",
+        "Etoshine",
+        "Arcoxia"
+      ],
+      "documented_uses": "COX-2 selective anti-inflammatory medicine used for arthritis pain, gout flares, and musculoskeletal pain.",
+      "standard_instructions": "Take once daily with or without food using the lowest effective dose for the shortest time.",
+      "key_warnings": "Monitor blood pressure and avoid if you have uncontrolled hypertension, heart disease, or stomach ulcers.",
+      "source_name": "EMA / NHS Reference"
+    },
+    {
+      "canonical_name": "Ketorolac",
+      "generic_name": "Ketorolac",
+      "brand_names": [
+        "Ketorol",
+        "Ketorol-DT",
+        "Toradol"
+      ],
+      "documented_uses": "Strong short-term NSAID prescribed for moderate-to-severe acute pain (such as dental or post-operative pain).",
+      "standard_instructions": "Use only for short durations (typically <= 5 days) after food.",
+      "key_warnings": "High risk of stomach bleeding and kidney injury if overused or combined with other NSAIDs.",
+      "source_name": "FDA Boxed Warning / MedlinePlus"
+    },
+    {
+      "canonical_name": "Mefenamic Acid",
+      "generic_name": "Mefenamic Acid",
+      "brand_names": [
+        "Meftal",
+        "Ponstel"
+      ],
+      "documented_uses": "NSAID commonly used for short-term relief of menstrual cramps (dysmenorrhea) and mild-to-moderate pain.",
+      "standard_instructions": "Take with food or milk; do not use continuously beyond a few days without medical review.",
+      "key_warnings": "May cause stomach upset, ulcers, or kidney strain; avoid combining with aspirin/ibuprofen.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Piroxicam",
+      "generic_name": "Piroxicam",
+      "brand_names": [
+        "Dolonex",
+        "Feldene"
+      ],
+      "documented_uses": "Long-acting NSAID prescribed for chronic joint inflammation in osteoarthritis or rheumatoid arthritis.",
+      "standard_instructions": "Take once daily with food at the lowest effective dose.",
+      "key_warnings": "Higher risk of gastrointestinal bleeding compared with shorter-acting NSAIDs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Thiocolchicoside",
+      "generic_name": "Thiocolchicoside",
+      "brand_names": [
+        "Myoril",
+        "Thiospas"
+      ],
+      "documented_uses": "Muscle relaxant used short-term to relieve painful muscle spasms in back or neck conditions.",
+      "standard_instructions": "Take after meals for the shortest prescribed duration (typically up to 7 days).",
+      "key_warnings": "Avoid during pregnancy/breastfeeding and adhere strictly to maximum duration limits.",
+      "source_name": "EMA Safety Guidance"
+    },
+    {
+      "canonical_name": "Tizanidine",
+      "generic_name": "Tizanidine",
+      "brand_names": [
+        "Sirdalud",
+        "Zanaflex",
+        "Tizan"
+      ],
+      "documented_uses": "Short-acting muscle relaxant used to treat painful muscle spasms and spasticity.",
+      "standard_instructions": "Take consistently with respect to food; do not combine with ciprofloxacin.",
+      "key_warnings": "Causes drowsiness and low blood pressure; avoid ciprofloxacin and fluvoxamine.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Baclofen",
+      "generic_name": "Baclofen",
+      "brand_names": [
+        "Liofen",
+        "Lioresal"
+      ],
+      "documented_uses": "Muscle relaxant prescribed for muscle spasticity, nerve-related spasms, and stiffness.",
+      "standard_instructions": "Take with food or milk; never stop taking abruptly after regular use.",
+      "key_warnings": "Causes sedation and dizziness; sudden discontinuation can cause severe withdrawal symptoms.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Rabeprazole",
+      "generic_name": "Rabeprazole",
+      "brand_names": [
+        "Razo",
+        "Rabicip",
+        "Aciphex"
+      ],
+      "documented_uses": "Proton pump inhibitor (PPI) that reduces stomach acid in GERD, heartburn, and peptic ulcers.",
+      "standard_instructions": "Swallow delayed-release tablets whole, typically 30 minutes before breakfast.",
+      "key_warnings": "Report persistent pain, trouble swallowing, or black stools.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Lansoprazole",
+      "generic_name": "Lansoprazole",
+      "brand_names": [
+        "Prevacid",
+        "Lanzol"
+      ],
+      "documented_uses": "PPI used to treat acid reflux, erosive esophagitis, and stomach ulcers.",
+      "standard_instructions": "Take once daily before eating; swallow capsules whole.",
+      "key_warnings": "Long-term use may lower magnesium or vitamin B12 levels.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Ranitidine",
+      "generic_name": "Ranitidine",
+      "brand_names": [
+        "Aciloc",
+        "Zantac"
+      ],
+      "documented_uses": "H2 blocker historically used to decrease stomach acid for heartburn and ulcers.",
+      "standard_instructions": "Take as directed; check with your pharmacist regarding current regulatory availability or alternatives like famotidine.",
+      "key_warnings": "Note: some ranitidine products were withdrawn in various markets; verify with your pharmacist.",
+      "source_name": "FDA / MedlinePlus"
+    },
+    {
+      "canonical_name": "Metoclopramide",
+      "generic_name": "Metoclopramide",
+      "brand_names": [
+        "Perinorm",
+        "Reglan"
+      ],
+      "documented_uses": "Medication used short-term for nausea, vomiting, and delayed stomach emptying.",
+      "standard_instructions": "Usually taken 30 minutes before meals and at bedtime.",
+      "key_warnings": "Avoid prolonged use (> 12 weeks) due to risk of involuntary movement disorders (tardive dyskinesia).",
+      "source_name": "FDA Boxed Warning / MedlinePlus"
+    },
+    {
+      "canonical_name": "Dicyclomine",
+      "generic_name": "Dicyclomine",
+      "brand_names": [
+        "Cyclopam",
+        "Bentyl"
+      ],
+      "documented_uses": "Antispasmodic medicine used to relieve abdominal cramps and irritable bowel spasms.",
+      "standard_instructions": "Take before or after meals as directed; stay cool in hot weather.",
+      "key_warnings": "May cause dry mouth, blurred vision, dizziness, or constipation.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Drotaverine",
+      "generic_name": "Drotaverine",
+      "brand_names": [
+        "Drotin",
+        "Drotin-DS"
+      ],
+      "documented_uses": "Antispasmodic used for smooth-muscle abdominal, menstrual, or kidney-stone cramping pain.",
+      "standard_instructions": "Take with or without food as prescribed.",
+      "key_warnings": "May rarely cause dizziness or low blood pressure; rise slowly if lightheaded.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Loperamide",
+      "generic_name": "Loperamide",
+      "brand_names": [
+        "Imodium",
+        "Eldoper",
+        "Roko"
+      ],
+      "documented_uses": "Antidiarrheal medication that slows gut movement to control acute or chronic diarrhea.",
+      "standard_instructions": "Take after loose stools as directed on your prescription; stay hydrated with oral rehydration fluids.",
+      "key_warnings": "Do not use if you have high fever or bloody/black stools; never exceed maximum daily dose.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Bisacodyl",
+      "generic_name": "Bisacodyl",
+      "brand_names": [
+        "Dulcolax",
+        "Julax"
+      ],
+      "documented_uses": "Short-term stimulant laxative used to relieve occasional constipation.",
+      "standard_instructions": "Swallow enteric-coated tablets whole at bedtime; do not take within 1 hour of milk or antacids.",
+      "key_warnings": "For short-term use only; seek medical care for severe abdominal pain or rectal bleeding.",
+      "source_name": "MedlinePlus / NHS"
+    },
+    {
+      "canonical_name": "Lactulose",
+      "generic_name": "Lactulose",
+      "brand_names": [
+        "Duphalac",
+        "Looz"
+      ],
+      "documented_uses": "Osmotic laxative used for constipation and to help lower blood ammonia in liver disease.",
+      "standard_instructions": "Measure dose carefully; may mix with water or juice to improve taste and drink extra fluids.",
+      "key_warnings": "May cause temporary bloating or gas; monitor stools if used for liver encephalopathy.",
+      "source_name": "MedlinePlus / NHS"
+    },
+    {
+      "canonical_name": "Ursodeoxycholic Acid",
+      "generic_name": "Ursodeoxycholic Acid",
+      "brand_names": [
+        "Udiliv",
+        "Ursocol",
+        "Actigall"
+      ],
+      "documented_uses": "Bile acid medication used to dissolve certain gallstones and protect liver cells in cholestatic liver conditions.",
+      "standard_instructions": "Take with food or after meals as prescribed.",
+      "key_warnings": "Do not take together with aluminum-based antacids; report right-upper abdominal pain.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Olmesartan",
+      "generic_name": "Olmesartan",
+      "brand_names": [
+        "Olmesar",
+        "Benicar",
+        "Olmy"
+      ],
+      "documented_uses": "Angiotensin II receptor blocker used to lower high blood pressure.",
+      "standard_instructions": "Take once daily at the same time each day, with or without food.",
+      "key_warnings": "Must not be used during pregnancy; report severe chronic diarrhea with weight loss.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Valsartan",
+      "generic_name": "Valsartan",
+      "brand_names": [
+        "Diovan",
+        "Valzaar"
+      ],
+      "documented_uses": "ARB medication used for high blood pressure, heart failure, and post-heart-attack care.",
+      "standard_instructions": "Take consistently once or twice daily as directed.",
+      "key_warnings": "Avoid in pregnancy; monitor potassium and kidney function.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Enalapril",
+      "generic_name": "Enalapril",
+      "brand_names": [
+        "Envas",
+        "Vasotec"
+      ],
+      "documented_uses": "ACE inhibitor prescribed for high blood pressure and heart failure.",
+      "standard_instructions": "Take once or twice daily with or without food.",
+      "key_warnings": "Avoid during pregnancy; seek urgent care for facial/throat swelling or persistent dry cough.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Ramipril",
+      "generic_name": "Ramipril",
+      "brand_names": [
+        "Cardace",
+        "Altace"
+      ],
+      "documented_uses": "ACE inhibitor used for high blood pressure, heart failure, and cardiovascular protection.",
+      "standard_instructions": "Take once daily at the same time each day.",
+      "key_warnings": "Contraindicated in pregnancy; seek emergency help for angioedema (lip/tongue/throat swelling).",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Atenolol",
+      "generic_name": "Atenolol",
+      "brand_names": [
+        "Tenormin",
+        "Aten"
+      ],
+      "documented_uses": "Beta-blocker prescribed for high blood pressure, angina, and heart rate control.",
+      "standard_instructions": "Take once daily at a consistent time; never stop abruptly.",
+      "key_warnings": "Can slow heart rate and mask low-blood-sugar signs in diabetes.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Bisoprolol",
+      "generic_name": "Bisoprolol",
+      "brand_names": [
+        "Concor",
+        "Zebeta"
+      ],
+      "documented_uses": "Cardioselective beta-blocker used for hypertension, angina, and chronic heart failure.",
+      "standard_instructions": "Take once daily in the morning with or without food; do not stop suddenly.",
+      "key_warnings": "Monitor for dizziness, slow pulse, or worsening shortness of breath.",
+      "source_name": "FDA DailyMed / NHS"
+    },
+    {
+      "canonical_name": "Nebivolol",
+      "generic_name": "Nebivolol",
+      "brand_names": [
+        "Nebicard",
+        "Bystolic"
+      ],
+      "documented_uses": "Beta-blocker prescribed for high blood pressure and heart rate management.",
+      "standard_instructions": "Take once daily with or without food; do not stop abruptly.",
+      "key_warnings": "Report unusually slow heart rate, dizziness, or breathing difficulty.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Propranolol",
+      "generic_name": "Propranolol",
+      "brand_names": [
+        "Inderal",
+        "Ciplar",
+        "Ciplar LA"
+      ],
+      "documented_uses": "Beta-blocker used for high blood pressure, tremors, migraine prevention, and performance anxiety/palpitations.",
+      "standard_instructions": "Take regularly as prescribed; swallow extended-release capsules whole and never stop abruptly.",
+      "key_warnings": "Avoid in asthma/wheezing unless cleared by your doctor; can mask low-blood-sugar symptoms.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Diltiazem",
+      "generic_name": "Diltiazem",
+      "brand_names": [
+        "Dilzem",
+        "Cardizem"
+      ],
+      "documented_uses": "Calcium channel blocker used for high blood pressure, chest pain (angina), and heart rate control.",
+      "standard_instructions": "Swallow extended-release forms whole; take consistently at the same times daily.",
+      "key_warnings": "Report dizziness, ankle swelling, or very slow pulse; interacts with statins and beta-blockers.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Nifedipine",
+      "generic_name": "Nifedipine",
+      "brand_names": [
+        "Nicardia",
+        "Procardia",
+        "Adalat"
+      ],
+      "documented_uses": "Vasodilating calcium channel blocker used for hypertension and angina.",
+      "standard_instructions": "Swallow sustained-release tablets whole without crushing; avoid grapefruit juice.",
+      "key_warnings": "May cause flushing, headache, ankle swelling, or rapid pulse.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Torsemide",
+      "generic_name": "Torsemide",
+      "brand_names": [
+        "Dytor",
+        "Demadex"
+      ],
+      "documented_uses": "Water pill (loop diuretic) prescribed to reduce fluid retention (edema) and manage blood pressure.",
+      "standard_instructions": "Usually taken once daily in the morning to avoid nighttime urination.",
+      "key_warnings": "Monitor electrolytes and kidney function; report severe dizziness or muscle cramps.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Spironolactone",
+      "generic_name": "Spironolactone",
+      "brand_names": [
+        "Aldactone"
+      ],
+      "documented_uses": "Diuretic and aldosterone blocker used for heart failure, fluid retention, high blood pressure, and hormonal acne/PCOS.",
+      "standard_instructions": "Take with food if stomach upset occurs, preferably earlier in the day.",
+      "key_warnings": "Can raise blood potassium levels; avoid potassium supplements/salt substitutes unless prescribed.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Hydrochlorothiazide",
+      "generic_name": "Hydrochlorothiazide",
+      "brand_names": [
+        "Aquazide",
+        "HCTZ",
+        "Microzide"
+      ],
+      "documented_uses": "Thiazide water pill used for high blood pressure and mild fluid retention.",
+      "standard_instructions": "Take in the morning with or without food.",
+      "key_warnings": "Can lower potassium/sodium and increase sun sensitivity; stay hydrated.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Chlorthalidone",
+      "generic_name": "Chlorthalidone",
+      "brand_names": [
+        "Thalitone",
+        "Clorpres"
+      ],
+      "documented_uses": "Long-acting diuretic prescribed for high blood pressure and fluid retention.",
+      "standard_instructions": "Take once daily in the morning with food.",
+      "key_warnings": "Periodic potassium, sodium, and kidney blood tests are recommended.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Digoxin",
+      "generic_name": "Digoxin",
+      "brand_names": [
+        "Lanoxin"
+      ],
+      "documented_uses": "Heart medication used for atrial fibrillation rate control and selected heart failure patients.",
+      "standard_instructions": "Take once daily at the same time; attend all blood-level checkups.",
+      "key_warnings": "Narrow safety window: seek prompt care for nausea, vomiting, blurred/yellow vision, or irregular pulse.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Isosorbide Mononitrate",
+      "generic_name": "Isosorbide Mononitrate",
+      "brand_names": [
+        "Imdur",
+        "Monotrate",
+        "Ismo"
+      ],
+      "documented_uses": "Long-acting nitrate used to prevent chest pain (angina) in coronary artery disease.",
+      "standard_instructions": "Take once daily in the morning (or as directed) with a nitrate-free interval to keep it effective.",
+      "key_warnings": "NEVER combine with sildenafil/tadalafil (dangerously low blood pressure); headache is common early on.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Nitroglycerin",
+      "generic_name": "Nitroglycerin",
+      "brand_names": [
+        "Sorbitrate",
+        "Nitrostat"
+      ],
+      "documented_uses": "Fast-acting nitrate used to relieve acute chest pain (angina) episodes.",
+      "standard_instructions": "Sit down before placing under the tongue; seek emergency care if chest pain persists after 1 dose / 5 minutes.",
+      "key_warnings": "Strictly avoid combining with erectile dysfunction drugs (sildenafil/tadalafil) due to severe blood pressure drop.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Fenofibrate",
+      "generic_name": "Fenofibrate",
+      "brand_names": [
+        "Lipicard",
+        "Tricor"
+      ],
+      "documented_uses": "Lipid-lowering drug used primarily to reduce high triglycerides and improve cholesterol.",
+      "standard_instructions": "Take once daily (many formulations with meals\u2014check your bottle).",
+      "key_warnings": "Report unexplained muscle pain/weakness (especially if combined with a statin) or abdominal pain.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Ezetimibe",
+      "generic_name": "Ezetimibe",
+      "brand_names": [
+        "Ezedoc",
+        "Zetia"
+      ],
+      "documented_uses": "Non-statin cholesterol medicine that lowers intestinal cholesterol absorption.",
+      "standard_instructions": "Take once daily with or without food, alone or with a statin.",
+      "key_warnings": "Report persistent muscle aches or unexplained fatigue.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Rivaroxaban",
+      "generic_name": "Rivaroxaban",
+      "brand_names": [
+        "Xarelto"
+      ],
+      "documented_uses": "Oral blood thinner used to prevent stroke in atrial fibrillation and treat/prevent DVT or pulmonary embolism.",
+      "standard_instructions": "The 15mg and 20mg doses MUST be taken with food for proper absorption; never skip or stop abruptly.",
+      "key_warnings": "Increases bleeding risk; seek urgent care for unusual bruising, pink urine, or black stools.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Apixaban",
+      "generic_name": "Apixaban",
+      "brand_names": [
+        "Eliquis"
+      ],
+      "documented_uses": "Blood thinner prescribed to prevent blood clots and stroke in atrial fibrillation or after DVT/PE.",
+      "standard_instructions": "Take twice daily at consistent 12-hour intervals, with or without food; do not stop suddenly.",
+      "key_warnings": "Increases bleeding risk; inform surgeons/dentists and avoid unapproved NSAIDs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Ticagrelor",
+      "generic_name": "Ticagrelor",
+      "brand_names": [
+        "Brilinta",
+        "Brilique"
+      ],
+      "documented_uses": "Antiplatelet blood thinner used with low-dose aspirin after acute coronary syndrome or heart stents.",
+      "standard_instructions": "Take twice daily consistently; never stop without your cardiologist's approval.",
+      "key_warnings": "Increases bleeding risk and may cause mild shortness of breath; high-dose aspirin (>100mg) reduces its effect.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Tranexamic Acid",
+      "generic_name": "Tranexamic Acid",
+      "brand_names": [
+        "Pause",
+        "Trenaxa",
+        "Lysteda"
+      ],
+      "documented_uses": "Medication used short-term to reduce heavy menstrual bleeding or acute bleeding episodes.",
+      "standard_instructions": "Swallow whole with water during active bleeding days as prescribed.",
+      "key_warnings": "Seek urgent care for leg swelling, chest pain, vision changes, or sudden shortness of breath.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Glimepiride",
+      "generic_name": "Glimepiride",
+      "brand_names": [
+        "Amaryl",
+        "Glimestar"
+      ],
+      "documented_uses": "Oral diabetes medication that helps the pancreas release insulin to lower blood sugar.",
+      "standard_instructions": "Take once daily with breakfast or the first main meal.",
+      "key_warnings": "Can cause low blood sugar (sweating, shakiness, dizziness), especially if meals are skipped.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Sitagliptin",
+      "generic_name": "Sitagliptin",
+      "brand_names": [
+        "Januvia",
+        "Istavel"
+      ],
+      "documented_uses": "Oral diabetes medicine that helps control blood sugar after meals in type 2 diabetes.",
+      "standard_instructions": "Take once daily at any consistent time, with or without food.",
+      "key_warnings": "Report severe persistent abdominal pain (rare pancreatitis warning) or joint pain.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Vildagliptin",
+      "generic_name": "Vildagliptin",
+      "brand_names": [
+        "Galvus",
+        "Zomelis"
+      ],
+      "documented_uses": "Oral diabetes medication used to lower blood glucose in type 2 diabetes.",
+      "standard_instructions": "Take once or twice daily as directed, with or without food.",
+      "key_warnings": "Periodic liver function tests may be advised; report yellowing of eyes or dark urine.",
+      "source_name": "EMA / Clinical Reference"
+    },
+    {
+      "canonical_name": "Teneligliptin",
+      "generic_name": "Teneligliptin",
+      "brand_names": [
+        "Tenepure",
+        "Tenepla",
+        "Ziten"
+      ],
+      "documented_uses": "Oral DPP-4 inhibitor used to manage blood sugar in type 2 diabetes.",
+      "standard_instructions": "Take once daily at roughly the same time each day.",
+      "key_warnings": "Use cautiously with heart rhythm (QT) risks or when combined with insulin/sulfonylureas.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Empagliflozin",
+      "generic_name": "Empagliflozin",
+      "brand_names": [
+        "Jardiance",
+        "Gibtulio"
+      ],
+      "documented_uses": "Medication used for type 2 diabetes, heart failure, and chronic kidney protection.",
+      "standard_instructions": "Take once daily in the morning, with or without food; stay well hydrated.",
+      "key_warnings": "Increases urinary tract/yeast infection risk and rarely ketoacidosis; seek care for nausea, vomiting, or severe fatigue.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Dapagliflozin",
+      "generic_name": "Dapagliflozin",
+      "brand_names": [
+        "Forxiga",
+        "Farxiga",
+        "Udapa"
+      ],
+      "documented_uses": "SGLT2 inhibitor prescribed for type 2 diabetes, heart failure, and kidney disease protection.",
+      "standard_instructions": "Take once daily in the morning and maintain adequate hydration.",
+      "key_warnings": "Watch for dehydration, urinary/genital fungal infections, or rare ketoacidosis symptoms.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Pioglitazone",
+      "generic_name": "Pioglitazone",
+      "brand_names": [
+        "Actos",
+        "Pioz"
+      ],
+      "documented_uses": "Insulin-sensitizing diabetes pill used for type 2 diabetes.",
+      "standard_instructions": "Take once daily with or without food.",
+      "key_warnings": "Can cause fluid retention/weight gain; avoid in symptomatic heart failure.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Voglibose",
+      "generic_name": "Voglibose",
+      "brand_names": [
+        "Volix",
+        "Vocarb"
+      ],
+      "documented_uses": "Oral diabetes medicine that slows carbohydrate digestion to blunt blood sugar spikes after meals.",
+      "standard_instructions": "Take immediately before each main meal.",
+      "key_warnings": "May cause gas or bloating; if low blood sugar occurs while on combination therapy, treat with pure glucose.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Carbimazole",
+      "generic_name": "Carbimazole",
+      "brand_names": [
+        "Neomercazole"
+      ],
+      "documented_uses": "Antithyroid medicine used to treat hyperthyroidism (overactive thyroid).",
+      "standard_instructions": "Take consistently as prescribed and attend thyroid blood tests.",
+      "key_warnings": "Stop and contact a doctor urgently if you develop fever, sore throat, or mouth ulcers (rare white-cell drop).",
+      "source_name": "NHS / Clinical Reference"
+    },
+    {
+      "canonical_name": "Levocetirizine",
+      "generic_name": "Levocetirizine",
+      "brand_names": [
+        "Xyzal",
+        "Teczine",
+        "Levocet"
+      ],
+      "documented_uses": "Antihistamine used for allergic rhinitis, sneezing, itching, and hives.",
+      "standard_instructions": "Usually taken once daily in the evening, with or without food.",
+      "key_warnings": "May cause mild drowsiness; avoid alcohol and sedatives.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Loratadine",
+      "generic_name": "Loratadine",
+      "brand_names": [
+        "Claritin",
+        "Lorfast"
+      ],
+      "documented_uses": "Once-daily antihistamine for seasonal allergies and hives.",
+      "standard_instructions": "Take once daily with or without food.",
+      "key_warnings": "Generally non-drowsy at standard doses.",
+      "source_name": "MedlinePlus / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Chlorpheniramine",
+      "generic_name": "Chlorpheniramine",
+      "brand_names": [
+        "Piriton",
+        "CPM"
+      ],
+      "documented_uses": "Short-acting antihistamine for acute allergy symptoms, sneezing, and runny nose.",
+      "standard_instructions": "Take as directed; assess alertness before driving.",
+      "key_warnings": "Causes noticeable drowsiness and dry mouth; avoid alcohol.",
+      "source_name": "MedlinePlus / NHS"
+    },
+    {
+      "canonical_name": "Budesonide",
+      "generic_name": "Budesonide",
+      "brand_names": [
+        "Budecort",
+        "Pulmicort"
+      ],
+      "documented_uses": "Preventive anti-inflammatory inhaler/nebulizer medicine for long-term asthma and COPD control.",
+      "standard_instructions": "Use regularly every day as prescribed and rinse your mouth with water after inhalation.",
+      "key_warnings": "Not for sudden asthma attacks (keep a rescue inhaler); rinsing prevents oral thrush.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Fluticasone",
+      "generic_name": "Fluticasone",
+      "brand_names": [
+        "Flixonase",
+        "Flohale",
+        "Flonase"
+      ],
+      "documented_uses": "Anti-inflammatory steroid nasal spray (allergic rhinitis) or inhaler (asthma maintenance).",
+      "standard_instructions": "Use consistently; rinse mouth after inhaled lung formulations.",
+      "key_warnings": "Not a rescue bronchodilator for sudden breathing emergencies.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Tiotropium",
+      "generic_name": "Tiotropium",
+      "brand_names": [
+        "Tiova",
+        "Spiriva"
+      ],
+      "documented_uses": "Once-daily maintenance inhaler for COPD and asthma airway opening.",
+      "standard_instructions": "Inhale once daily; never swallow capsules if using a dry-powder capsule inhaler.",
+      "key_warnings": "Not for acute rescue breathing relief; report eye pain or difficulty urinating.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Acebrophylline",
+      "generic_name": "Acebrophylline",
+      "brand_names": [
+        "AB Phylline"
+      ],
+      "documented_uses": "Airway-relaxing and mucus-clearing medicine used in asthma and COPD.",
+      "standard_instructions": "Take after meals as directed.",
+      "key_warnings": "Report nausea, fast heartbeat, or restlessness.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Acetylcysteine",
+      "generic_name": "Acetylcysteine",
+      "brand_names": [
+        "Mucomix",
+        "Mucinac",
+        "NAC"
+      ],
+      "documented_uses": "Mucus-thinning medication used to ease thick airway secretions in chronic bronchitis/COPD.",
+      "standard_instructions": "Dissolve effervescent tablets fully in water and drink promptly.",
+      "key_warnings": "Drink plenty of fluids; report wheezing or allergic rash.",
+      "source_name": "NHS / Clinical Reference"
+    },
+    {
+      "canonical_name": "Ambroxol",
+      "generic_name": "Ambroxol",
+      "brand_names": [
+        "Mucolite",
+        "Ambrodil"
+      ],
+      "documented_uses": "Secretolytic medicine used to thin and clear thick phlegm in productive coughs.",
+      "standard_instructions": "Take after meals with a glass of water.",
+      "key_warnings": "Seek medical care if cough persists beyond 1\u20132 weeks or is accompanied by high fever.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Dextromethorphan",
+      "generic_name": "Dextromethorphan",
+      "brand_names": [
+        "Benadryl DR",
+        "Delsym"
+      ],
+      "documented_uses": "Antitussive used for temporary relief of dry, non-productive cough.",
+      "standard_instructions": "Measure liquid doses with a proper dosing cup; do not exceed recommended frequency.",
+      "key_warnings": "Avoid combining with MAOIs or certain SSRIs due to serotonin interaction risk.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Pregabalin",
+      "generic_name": "Pregabalin",
+      "brand_names": [
+        "Lyrica",
+        "Pregalin",
+        "Maxgalin"
+      ],
+      "documented_uses": "Medication used for nerve pain (neuropathy, sciatica), fibromyalgia, and partial seizures.",
+      "standard_instructions": "Take consistently with or without food; do not stop suddenly.",
+      "key_warnings": "Can cause dizziness, drowsiness, swelling, and breathing depression if combined with opioids.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Amitriptyline",
+      "generic_name": "Amitriptyline",
+      "brand_names": [
+        "Tryptomer",
+        "Elavil"
+      ],
+      "documented_uses": "Medication prescribed at low doses for nerve pain or migraine prevention and at higher doses for depression.",
+      "standard_instructions": "Usually taken at bedtime to reduce daytime sleepiness.",
+      "key_warnings": "Causes dry mouth, drowsiness, and dizziness; avoid alcohol and check interactions with SSRIs/tramadol.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Duloxetine",
+      "generic_name": "Duloxetine",
+      "brand_names": [
+        "Cymbalta",
+        "Duzela"
+      ],
+      "documented_uses": "Serotonin-norepinephrine reuptake inhibitor used for depression, anxiety, fibromyalgia, and diabetic nerve pain.",
+      "standard_instructions": "Swallow delayed-release capsules whole at the same time each day; do not stop abruptly.",
+      "key_warnings": "Monitor for serotonin syndrome with tramadol/triptans and avoid heavy alcohol use.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Escitalopram",
+      "generic_name": "Escitalopram",
+      "brand_names": [
+        "Nexito",
+        "Lexapro",
+        "Cipralex"
+      ],
+      "documented_uses": "SSRI used to treat generalized anxiety disorder and major depressive disorder.",
+      "standard_instructions": "Take once daily in the morning or evening; do not stop abruptly.",
+      "key_warnings": "Check interactions with tramadol, NSAIDs, and QT-prolonging drugs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Sertraline",
+      "generic_name": "Sertraline",
+      "brand_names": [
+        "Zoloft",
+        "Serta",
+        "Daxid"
+      ],
+      "documented_uses": "SSRI prescribed for depression, panic disorder, OCD, and anxiety.",
+      "standard_instructions": "Take once daily with or without food; never stop abruptly.",
+      "key_warnings": "Monitor for serotonin syndrome if combined with tramadol or triptans; may increase bleeding with NSAIDs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Fluoxetine",
+      "generic_name": "Fluoxetine",
+      "brand_names": [
+        "Prozac",
+        "Fludac"
+      ],
+      "documented_uses": "SSRI used for depression, OCD, panic disorder, and related mood conditions.",
+      "standard_instructions": "Usually taken once daily in the morning.",
+      "key_warnings": "Has a long half-life and inhibits several liver enzymes; verify interactions with tramadol/warfarin.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Alprazolam",
+      "generic_name": "Alprazolam",
+      "brand_names": [
+        "Alprax",
+        "Xanax",
+        "Restyl"
+      ],
+      "documented_uses": "Short-acting benzodiazepine prescribed for acute anxiety or panic disorder.",
+      "standard_instructions": "Take strictly at the lowest prescribed dose for short durations; never stop abruptly.",
+      "key_warnings": "Carries high risk of sedation, dependence, and dangerous breathing suppression with opioids or alcohol.",
+      "source_name": "FDA Boxed Warning / MedlinePlus"
+    },
+    {
+      "canonical_name": "Lorazepam",
+      "generic_name": "Lorazepam",
+      "brand_names": [
+        "Ativan",
+        "Lopez"
+      ],
+      "documented_uses": "Benzodiazepine used for short-term anxiety relief, acute agitation, or seizure emergencies.",
+      "standard_instructions": "Use strictly as prescribed; avoid alcohol and driving.",
+      "key_warnings": "Risk of dependence and life-threatening sedation when combined with opioids.",
+      "source_name": "FDA Boxed Warning / MedlinePlus"
+    },
+    {
+      "canonical_name": "Zolpidem",
+      "generic_name": "Zolpidem",
+      "brand_names": [
+        "Zolfresh",
+        "Ambien",
+        "Nitrest"
+      ],
+      "documented_uses": "Short-term sleep medication for insomnia.",
+      "standard_instructions": "Take immediately before getting into bed with at least 7\u20138 hours available for sleep.",
+      "key_warnings": "Avoid alcohol and other sedatives; report sleep-walking or next-morning drowsiness.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Levetiracetam",
+      "generic_name": "Levetiracetam",
+      "brand_names": [
+        "Keppra",
+        "Levipil",
+        "Levexa"
+      ],
+      "documented_uses": "Anti-seizure medication used to control focal and generalized seizures.",
+      "standard_instructions": "Take twice daily at evenly spaced times; never skip doses or stop abruptly.",
+      "key_warnings": "Report unusual mood changes, irritability, or dizziness.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Betahistine",
+      "generic_name": "Betahistine",
+      "brand_names": [
+        "Vertin",
+        "Betaserc"
+      ],
+      "documented_uses": "Medication used to reduce vertigo, dizziness, and ringing in the ears in Meniere's syndrome.",
+      "standard_instructions": "Take with or after meals to minimize mild stomach upset.",
+      "key_warnings": "Use cautiously in patients with asthma or stomach ulcers.",
+      "source_name": "NHS / Clinical Reference"
+    },
+    {
+      "canonical_name": "Flunarizine",
+      "generic_name": "Flunarizine",
+      "brand_names": [
+        "Sibelium",
+        "Migarid"
+      ],
+      "documented_uses": "Preventive medication used to reduce migraine frequency and vertigo.",
+      "standard_instructions": "Typically taken once daily at bedtime.",
+      "key_warnings": "May cause drowsiness, weight gain, or low mood with long-term use; monitor periodically.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Sumatriptan",
+      "generic_name": "Sumatriptan",
+      "brand_names": [
+        "Suminat",
+        "Imitrex"
+      ],
+      "documented_uses": "Targeted migraine medication used to relieve acute migraine headaches once they start.",
+      "standard_instructions": "Take at the first sign of migraine; do not use for daily prevention.",
+      "key_warnings": "Avoid in uncontrolled high blood pressure or coronary artery disease; check serotonin interactions with SSRIs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Cholecalciferol",
+      "generic_name": "Cholecalciferol (Vitamin D3)",
+      "brand_names": [
+        "Uprise-D3",
+        "D-Rise",
+        "Vitamin D3",
+        "Calcirol"
+      ],
+      "documented_uses": "Vitamin D3 supplement used to correct vitamin D deficiency and support calcium absorption and bone health.",
+      "standard_instructions": "Take with a main meal containing healthy fats for best absorption; follow weekly vs. daily schedule carefully.",
+      "key_warnings": "Do not take high-dose 60,000 IU capsules daily\u2014confirm exact weekly/monthly frequency.",
+      "source_name": "NIH ODS / MedlinePlus"
+    },
+    {
+      "canonical_name": "Methylcobalamin",
+      "generic_name": "Methylcobalamin (Vitamin B12)",
+      "brand_names": [
+        "Mecobal",
+        "Methycobal",
+        "Nurokind"
+      ],
+      "documented_uses": "Active form of vitamin B12 used to treat B12 deficiency, anemia, and peripheral nerve symptoms.",
+      "standard_instructions": "Take once daily as prescribed, with or without food.",
+      "key_warnings": "Generally well tolerated; periodic B12 blood level checks help confirm recovery.",
+      "source_name": "NIH ODS / Clinical Reference"
+    },
+    {
+      "canonical_name": "Folic Acid",
+      "generic_name": "Folic Acid (Vitamin B9)",
+      "brand_names": [
+        "Folvite",
+        "Folate"
+      ],
+      "documented_uses": "Folate supplement used for folate-deficiency anemia, pregnancy neural-tube protection, and alongside methotrexate.",
+      "standard_instructions": "Take once daily with water.",
+      "key_warnings": "Can mask vitamin B12 deficiency anemia if B12 is not checked.",
+      "source_name": "NIH ODS / MedlinePlus"
+    },
+    {
+      "canonical_name": "Ferrous Sulfate",
+      "generic_name": "Ferrous Sulfate (Iron)",
+      "brand_names": [
+        "Autrin",
+        "Fefol",
+        "Orofer"
+      ],
+      "documented_uses": "Iron supplement prescribed to treat iron-deficiency anemia.",
+      "standard_instructions": "Best absorbed on an empty stomach with water or vitamin C, or after food if stomach upset occurs; separate by 2\u20134 hours from calcium, thyroid meds, and antacids.",
+      "key_warnings": "Commonly turns stools dark green/black and can cause constipation; keep out of reach of children.",
+      "source_name": "MedlinePlus / NIH ODS"
+    },
+    {
+      "canonical_name": "Zinc Sulfate",
+      "generic_name": "Zinc Sulfate",
+      "brand_names": [
+        "Zincovit",
+        "Zinconia"
+      ],
+      "documented_uses": "Zinc supplement used to support recovery during acute diarrhea, zinc deficiency, and immune nutrition.",
+      "standard_instructions": "Take with food if nausea occurs; separate by 2 hours from fluoroquinolone or tetracycline antibiotics.",
+      "key_warnings": "Long-term high zinc intake can deplete copper.",
+      "source_name": "NIH ODS / WHO"
+    },
+    {
+      "canonical_name": "Allopurinol",
+      "generic_name": "Allopurinol",
+      "brand_names": [
+        "Zyloric",
+        "Zyloprim"
+      ],
+      "documented_uses": "Daily preventive medication that lowers uric acid to prevent gout flares and uric acid kidney stones.",
+      "standard_instructions": "Take after meals with plenty of water; do not start or stop during an acute gout flare without medical guidance.",
+      "key_warnings": "Stop immediately and seek care if a skin rash or fever develops (rare severe hypersensitivity).",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Febuxostat",
+      "generic_name": "Febuxostat",
+      "brand_names": [
+        "Febustat",
+        "Uloric",
+        "Zurig"
+      ],
+      "documented_uses": "Uric-acid-lowering medication used for chronic gout management.",
+      "standard_instructions": "Take once daily with or without food.",
+      "key_warnings": "Discuss cardiovascular history with your doctor before starting; report chest pain or rash.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Tamsulosin",
+      "generic_name": "Tamsulosin",
+      "brand_names": [
+        "Urimax",
+        "Flomax",
+        "Veltam"
+      ],
+      "documented_uses": "Medication used to relax prostate and bladder-neck muscles to ease urination in BPH (enlarged prostate).",
+      "standard_instructions": "Take once daily 30 minutes after the same meal each day; swallow capsules whole.",
+      "key_warnings": "May cause dizziness when standing up; inform your eye surgeon before cataract surgery.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Silodosin",
+      "generic_name": "Silodosin",
+      "brand_names": [
+        "Silodal",
+        "Rapaflo"
+      ],
+      "documented_uses": "Alpha-blocker prescribed for urinary flow symptoms in benign prostatic hyperplasia (BPH).",
+      "standard_instructions": "Take once daily with a meal; swallow capsules whole.",
+      "key_warnings": "May cause lightheadedness upon standing and reversible changes in ejaculation.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Deflazacort",
+      "generic_name": "Deflazacort",
+      "brand_names": [
+        "Defcort",
+        "Emflaza"
+      ],
+      "documented_uses": "Oral steroid anti-inflammatory medicine used for allergic, autoimmune, and inflammatory conditions.",
+      "standard_instructions": "Take with food in the morning and follow tapering instructions exactly.",
+      "key_warnings": "Can raise blood sugar, blood pressure, and stomach irritation risk with NSAIDs.",
+      "source_name": "FDA DailyMed / Clinical Reference"
+    },
+    {
+      "canonical_name": "Methylprednisolone",
+      "generic_name": "Methylprednisolone",
+      "brand_names": [
+        "Medrol",
+        "Solu-Medrol"
+      ],
+      "documented_uses": "Oral corticosteroid used for severe inflammation, asthma flares, arthritis, and allergic reactions.",
+      "standard_instructions": "Take with food or milk and follow exact tapering schedules.",
+      "key_warnings": "Do not stop abruptly after multi-day courses; increases stomach ulcer risk with NSAIDs.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Dexamethasone",
+      "generic_name": "Dexamethasone",
+      "brand_names": [
+        "Decadron",
+        "Dexona"
+      ],
+      "documented_uses": "High-potency corticosteroid used for severe inflammatory, allergic, and swelling conditions.",
+      "standard_instructions": "Take with food, usually earlier in the day to minimize insomnia.",
+      "key_warnings": "Raises blood sugar and blood pressure; avoid combining with NSAIDs without stomach protection.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Ondansetron + Pantoprazole",
+      "generic_name": "Ondansetron",
+      "brand_names": [
+        "Emeset-O"
+      ],
+      "documented_uses": "Antiemetic used for nausea and vomiting.",
+      "standard_instructions": "Take as directed.",
+      "key_warnings": "Check QT warnings.",
+      "source_name": "FDA DailyMed"
+    },
+    {
+      "canonical_name": "Domperidone + Rabeprazole",
+      "generic_name": "Rabeprazole + Domperidone",
+      "brand_names": [
+        "Razo-D",
+        "Rabekind-DSR",
+        "Cyra-D"
+      ],
+      "documented_uses": "Combination capsule used for acid reflux (GERD), heartburn, and indigestion with nausea.",
+      "standard_instructions": "Take once daily on an empty stomach before breakfast; swallow whole.",
+      "key_warnings": "Verify heart-rhythm history if using long-term domperidone combinations.",
+      "source_name": "CDSCO / Clinical Reference"
+    },
+    {
+      "canonical_name": "Telmisartan + Amlodipine",
+      "generic_name": "Telmisartan + Amlodipine",
+      "brand_names": [
+        "Telma-AM",
+        "Telmikind-AM",
+        "Twynsta"
+      ],
+      "documented_uses": "Two-in-one blood pressure medication combining telmisartan and amlodipine.",
+      "standard_instructions": "Take once daily at the same time each day.",
+      "key_warnings": "Avoid during pregnancy; watch for ankle swelling or dizziness.",
+      "source_name": "FDA DailyMed / Clinical Reference"
+    },
+    {
+      "canonical_name": "Metformin + Glimepiride",
+      "generic_name": "Metformin + Glimepiride",
+      "brand_names": [
+        "Glycomet-GP",
+        "Amaryl M",
+        "Glimestar-M"
+      ],
+      "documented_uses": "Combination diabetes tablet helping lower both fasting and post-meal blood sugar.",
+      "standard_instructions": "Take with breakfast or meals to reduce stomach upset and prevent low blood sugar.",
+      "key_warnings": "Monitor for low blood sugar symptoms and review kidney function periodically.",
+      "source_name": "CDSCO / Clinical Reference"
+    },
+    {
+      "canonical_name": "Losartan + Hydrochlorothiazide",
+      "generic_name": "Losartan + Hydrochlorothiazide",
+      "brand_names": [
+        "Losar-H",
+        "Hyzaar"
+      ],
+      "documented_uses": "Combination blood pressure medication combining losartan and a mild water pill.",
+      "standard_instructions": "Take once daily in the morning.",
+      "key_warnings": "Avoid in pregnancy; monitor blood pressure, potassium, and hydration.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Atorvastatin + Aspirin",
+      "generic_name": "Atorvastatin + Aspirin",
+      "brand_names": [
+        "Atorva-Asp",
+        "Ecosprin AV"
+      ],
+      "documented_uses": "Cardiovascular prevention capsule combining cholesterol-lowering atorvastatin and low-dose aspirin.",
+      "standard_instructions": "Take once daily after food (usually evening/night) unless instructed otherwise.",
+      "key_warnings": "Increases bleeding risk; avoid extra NSAIDs and report muscle aches.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Cetirizine + Paracetamol + Phenylephrine",
+      "generic_name": "Paracetamol + Phenylephrine + Cetirizine",
+      "brand_names": [
+        "Sinarest",
+        "Cheston Cold",
+        "Wikoryl"
+      ],
+      "documented_uses": "Multi-symptom cold tablet for nasal congestion, fever, headache, and sneezing.",
+      "standard_instructions": "Take after food as directed; check all other medicines so you do not double paracetamol.",
+      "key_warnings": "Can raise blood pressure (phenylephrine) and cause drowsiness (cetirizine); avoid extra paracetamol.",
+      "source_name": "CDSCO / Clinical Reference"
+    },
+    {
+      "canonical_name": "Lisinopril + Hydrochlorothiazide",
+      "generic_name": "Lisinopril + Hydrochlorothiazide",
+      "brand_names": [
+        "Zestoretic",
+        "Prinzide"
+      ],
+      "documented_uses": "Combination antihypertensive combining lisinopril with hydrochlorothiazide.",
+      "standard_instructions": "Take once daily in the morning.",
+      "key_warnings": "Contraindicated in pregnancy; seek care for facial/throat swelling.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Carvedilol + Ivabradine",
+      "generic_name": "Ivabradine",
+      "brand_names": [
+        "Coralan",
+        "Ivabrad"
+      ],
+      "documented_uses": "Heart medication used to slow heart rate in selected heart failure and angina patients.",
+      "standard_instructions": "Take twice daily with meals.",
+      "key_warnings": "Report very slow pulse, dizziness, or brief visual brightness changes.",
+      "source_name": "FDA DailyMed / EMA"
+    },
+    {
+      "canonical_name": "Sacubitril + Valsartan",
+      "generic_name": "Sacubitril + Valsartan",
+      "brand_names": [
+        "Entresto",
+        "Vymada"
+      ],
+      "documented_uses": "Specialized heart failure medication that reduces hospitalizations and cardiovascular strain.",
+      "standard_instructions": "Take twice daily; NEVER take within 36 hours of an ACE inhibitor (enalapril/ramipril/lisinopril).",
+      "key_warnings": "Avoid in pregnancy and never combine with ACE inhibitors due to severe angioedema risk.",
+      "source_name": "FDA Boxed Warning / MedlinePlus"
+    },
+    {
+      "canonical_name": "Amlodipine + Atenolol",
+      "generic_name": "Amlodipine + Atenolol",
+      "brand_names": [
+        "Amlopres-AT",
+        "Amlokind-AT"
+      ],
+      "documented_uses": "Blood pressure and angina tablet combining amlodipine and atenolol.",
+      "standard_instructions": "Take once daily at the same time each day; do not stop abruptly.",
+      "key_warnings": "Monitor heart rate and blood pressure; avoid sudden discontinuation.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Amoxicillin + Lactobacillus",
+      "generic_name": "Amoxicillin + Probiotic",
+      "brand_names": [
+        "Moxikind",
+        "Novamox"
+      ],
+      "documented_uses": "Amoxicillin formulation for bacterial infections.",
+      "standard_instructions": "Complete full prescribed course.",
+      "key_warnings": "Do not use if allergic to penicillin.",
+      "source_name": "MedlinePlus / Clinical Reference"
+    },
+    {
+      "canonical_name": "Ornidazole + Ofloxacin",
+      "generic_name": "Ofloxacin + Ornidazole",
+      "brand_names": [
+        "Oflox-OZ",
+        "Zanocin-OZ",
+        "Ornof"
+      ],
+      "documented_uses": "Dual antibacterial/antiprotozoal tablet used for mixed gastrointestinal or pelvic infections.",
+      "standard_instructions": "Take after meals and strictly avoid alcohol during treatment and for 48 hours afterward.",
+      "key_warnings": "Carries fluoroquinolone tendon warnings and alcohol-disulfiram reactions.",
+      "source_name": "CDSCO / Clinical Reference"
+    },
+    {
+      "canonical_name": "Ciprofloxacin + Tinidazole",
+      "generic_name": "Ciprofloxacin + Tinidazole",
+      "brand_names": [
+        "Ciplox-TZ",
+        "Cifran-CT"
+      ],
+      "documented_uses": "Dual antimicrobial used for acute bacterial/protozoal diarrhea and mixed infections.",
+      "standard_instructions": "Take after meals with water; avoid alcohol completely during therapy.",
+      "key_warnings": "Monitor for tendon pain and severe nausea if combined with alcohol.",
+      "source_name": "CDSCO / Clinical Reference"
+    },
+    {
+      "canonical_name": "Domperidone + Esomeprazole",
+      "generic_name": "Esomeprazole + Domperidone",
+      "brand_names": [
+        "Nexpro-RD",
+        "Sompraz-D"
+      ],
+      "documented_uses": "Acid-reflux and motility capsule used for GERD, heartburn, and reflux nausea.",
+      "standard_instructions": "Take once daily before breakfast on an empty stomach.",
+      "key_warnings": "Check heart rhythm precautions if combined with QT-prolonging medicines.",
+      "source_name": "CDSCO / Clinical Reference"
+    },
+    {
+      "canonical_name": "Aceclofenac + Paracetamol",
+      "generic_name": "Aceclofenac + Paracetamol",
+      "brand_names": [
+        "Zerodol-P",
+        "Hifenac-P",
+        "Aldigesic-P"
+      ],
+      "documented_uses": "Anti-inflammatory and pain-relieving combination used for arthritis, dental, and muscular pain.",
+      "standard_instructions": "Take after food; avoid taking extra paracetamol/Dolo/Crocin alongside it.",
+      "key_warnings": "Contains paracetamol (liver limit) and an NSAID (stomach/kidney warnings).",
+      "source_name": "CDSCO / Clinical Reference"
+    },
+    {
+      "canonical_name": "Aceclofenac + Paracetamol + Serratiopeptidase",
+      "generic_name": "Aceclofenac + Paracetamol + Serratiopeptidase",
+      "brand_names": [
+        "Zerodol-SP",
+        "Hifenac-D"
+      ],
+      "documented_uses": "Combination tablet for post-injury or post-dental pain and swelling.",
+      "standard_instructions": "Take after meals; avoid doubling paracetamol or other NSAIDs.",
+      "key_warnings": "Carries NSAID stomach/bleeding warnings and paracetamol daily-limit precautions.",
+      "source_name": "CDSCO / Clinical Reference"
+    },
+    {
+      "canonical_name": "Trypsin + Chymotrypsin",
+      "generic_name": "Trypsin + Chymotrypsin",
+      "brand_names": [
+        "Chymoral Forte"
+      ],
+      "documented_uses": "Enzyme tablet used to help reduce post-surgical or post-traumatic swelling.",
+      "standard_instructions": "Swallow whole 30 minutes before meals.",
+      "key_warnings": "Discontinue if allergic rash occurs; use cautiously with blood thinners.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Chlorzoxazone + Paracetamol + Diclofenac",
+      "generic_name": "Diclofenac + Paracetamol + Chlorzoxazone",
+      "brand_names": [
+        "Mobizox",
+        "Myospaz Forte"
+      ],
+      "documented_uses": "Triple combination used short-term for painful acute muscle spasms and back strain.",
+      "standard_instructions": "Take after food; avoid alcohol and driving if drowsy, and avoid extra paracetamol.",
+      "key_warnings": "Carries drowsiness, liver, and stomach-ulcer precautions.",
+      "source_name": "CDSCO / Clinical Reference"
+    },
+    {
+      "canonical_name": "Paracetamol + Tramadol",
+      "generic_name": "Tramadol + Paracetamol",
+      "brand_names": [
+        "Ultracet",
+        "Calpol-T"
+      ],
+      "documented_uses": "Moderate-to-severe pain medication combining tramadol and paracetamol.",
+      "standard_instructions": "Take only the exact prescribed dose; avoid alcohol, sedatives, and extra paracetamol.",
+      "key_warnings": "Carries opioid sedation/dependence risk, seizure risk, and paracetamol liver-limit warnings.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Cinnarizine",
+      "generic_name": "Cinnarizine",
+      "brand_names": [
+        "Stugeron",
+        "Vertigon"
+      ],
+      "documented_uses": "Medicine used for motion sickness, dizziness, and inner-ear balance disorders.",
+      "standard_instructions": "Take after food to prevent mild stomach upset.",
+      "key_warnings": "May cause drowsiness; avoid alcohol and prolonged unnecessary use in older adults.",
+      "source_name": "NHS / Clinical Reference"
+    },
+    {
+      "canonical_name": "Prochlorperazine",
+      "generic_name": "Prochlorperazine",
+      "brand_names": [
+        "Stemetil",
+        "Compazine"
+      ],
+      "documented_uses": "Medication used for severe nausea, vomiting, and acute vertigo episodes.",
+      "standard_instructions": "Take as directed for short-term relief.",
+      "key_warnings": "May cause drowsiness or muscle stiffness; report involuntary movements promptly.",
+      "source_name": "NHS / FDA DailyMed"
+    },
+    {
+      "canonical_name": "Pheniramine",
+      "generic_name": "Pheniramine",
+      "brand_names": [
+        "Avil",
+        "Avil 25"
+      ],
+      "documented_uses": "Antihistamine used for acute allergic reactions, itching, hives, and sneezing.",
+      "standard_instructions": "Take as directed; avoid driving after taking it.",
+      "key_warnings": "Causes marked drowsiness and dry mouth; avoid alcohol.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Bilastine",
+      "generic_name": "Bilastine",
+      "brand_names": [
+        "Bilasure",
+        "Bilaxten",
+        "Bila"
+      ],
+      "documented_uses": "Once-daily non-drowsy antihistamine for allergic rhinitis and chronic hives.",
+      "standard_instructions": "Take 1 hour before or 2 hours after food or fruit juice for proper absorption.",
+      "key_warnings": "Avoid fruit juices near dosing as they significantly reduce effectiveness.",
+      "source_name": "EMA / Clinical Reference"
+    },
+    {
+      "canonical_name": "Ebastine",
+      "generic_name": "Ebastine",
+      "brand_names": [
+        "Ebast",
+        "Kestine"
+      ],
+      "documented_uses": "Antihistamine prescribed for allergic rhinitis and hives.",
+      "standard_instructions": "Take once daily with or without food.",
+      "key_warnings": "Check interactions with macrolide antibiotics and antifungals.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Mometasone",
+      "generic_name": "Mometasone",
+      "brand_names": [
+        "Nasonex",
+        "Metaspray",
+        "Momate"
+      ],
+      "documented_uses": "Steroid nasal spray used for allergic rhinitis and nasal polyps.",
+      "standard_instructions": "Prime pump before first use and aim slightly away from the nasal septum.",
+      "key_warnings": "Report persistent nosebleeds or nasal irritation.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Budesonide + Formoterol",
+      "generic_name": "Budesonide + Formoterol",
+      "brand_names": [
+        "Foracort",
+        "Symbicort",
+        "Budamate"
+      ],
+      "documented_uses": "Combination maintenance inhaler for asthma and COPD control.",
+      "standard_instructions": "Inhale as scheduled daily and rinse mouth with water afterward to prevent thrush.",
+      "key_warnings": "Contains a long-acting bronchodilator and steroid; clarify with your doctor whether it is also your reliever.",
+      "source_name": "FDA DailyMed / GINA"
+    },
+    {
+      "canonical_name": "Salmeterol + Fluticasone",
+      "generic_name": "Fluticasone + Salmeterol",
+      "brand_names": [
+        "Seroflo",
+        "Advair"
+      ],
+      "documented_uses": "Daily maintenance controller inhaler for asthma and COPD.",
+      "standard_instructions": "Use regularly twice daily and rinse mouth afterward; do NOT use for sudden asthma attacks.",
+      "key_warnings": "Always carry a separate fast-acting rescue inhaler unless instructed otherwise.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Doxofylline",
+      "generic_name": "Doxofylline",
+      "brand_names": [
+        "Doxolin",
+        "Doxobid"
+      ],
+      "documented_uses": "Airway-opening medication used for asthma and COPD maintenance.",
+      "standard_instructions": "Take once or twice daily after food as prescribed.",
+      "key_warnings": "Report nausea, rapid heartbeat, or restlessness.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Sildenafil",
+      "generic_name": "Sildenafil",
+      "brand_names": [
+        "Viagra",
+        "Manforce",
+        "Caverta"
+      ],
+      "documented_uses": "Vasodilator used for erectile dysfunction and (at specific doses) pulmonary arterial hypertension.",
+      "standard_instructions": "Take only as prescribed; never combine with nitrate heart medications.",
+      "key_warnings": "CONTRAINDICATED with nitrates (nitroglycerin, isosorbide) due to life-threatening blood pressure drop.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Tadalafil",
+      "generic_name": "Tadalafil",
+      "brand_names": [
+        "Cialis",
+        "Tadalis",
+        "Megalis"
+      ],
+      "documented_uses": "Vasodilator prescribed for erectile dysfunction, BPH urinary symptoms, or pulmonary hypertension.",
+      "standard_instructions": "Follow exact dosing schedule; never combine with nitrate heart medicines.",
+      "key_warnings": "Strictly contraindicated with nitrates; seek urgent care for sudden vision/hearing loss.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Finasteride",
+      "generic_name": "Finasteride",
+      "brand_names": [
+        "Proscar",
+        "Finpecia",
+        "Finax"
+      ],
+      "documented_uses": "Medication used for benign prostatic hyperplasia (5mg) or male pattern hair loss (1mg).",
+      "standard_instructions": "Take once daily; pregnant women must not handle crushed or broken tablets.",
+      "key_warnings": "Inform your doctor before PSA prostate blood tests.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Dutasteride",
+      "generic_name": "Dutasteride",
+      "brand_names": [
+        "Avodart",
+        "Dutas"
+      ],
+      "documented_uses": "Medication used to shrink an enlarged prostate and improve urinary flow in BPH.",
+      "standard_instructions": "Swallow capsules whole once daily; pregnant women must avoid handling leaking capsules.",
+      "key_warnings": "Do not donate blood for 6 months after stopping.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Mupirocin",
+      "generic_name": "Mupirocin",
+      "brand_names": [
+        "T-Bact",
+        "Bactroban"
+      ],
+      "documented_uses": "Topical antibiotic ointment used for localized bacterial skin infections such as impetigo.",
+      "standard_instructions": "Apply a small amount externally to the affected skin as directed; wash hands after applying.",
+      "key_warnings": "For external use only; keep away from eyes.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Clotrimazole",
+      "generic_name": "Clotrimazole",
+      "brand_names": [
+        "Candid",
+        "Lotrimin"
+      ],
+      "documented_uses": "Antifungal cream/powder/solution used for ringworm, athlete's foot, jock itch, and yeast skin infections.",
+      "standard_instructions": "Apply cleanly to the affected area and continue for the full prescribed duration even after itching stops.",
+      "key_warnings": "For external/local use as labeled; consult a doctor if infection worsens.",
+      "source_name": "MedlinePlus / NHS"
+    },
+    {
+      "canonical_name": "Ketoconazole",
+      "generic_name": "Ketoconazole",
+      "brand_names": [
+        "Nizoral",
+        "Keto"
+      ],
+      "documented_uses": "Antifungal shampoo or cream used for dandruff, seborrheic dermatitis, and fungal skin infections.",
+      "standard_instructions": "Use externally as directed on scalp or skin.",
+      "key_warnings": "Oral ketoconazole carries serious liver warnings and is reserved only for special cases.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Tobramycin",
+      "generic_name": "Tobramycin",
+      "brand_names": [
+        "Tobrex",
+        "Tobacin"
+      ],
+      "documented_uses": "Antibiotic eye drops/ointment prescribed for bacterial eye infections (conjunctivitis).",
+      "standard_instructions": "Instill prescribed drops cleanly without touching the dropper tip to the eye.",
+      "key_warnings": "Remove contact lenses during active eye infections; seek care if eye pain or vision worsens.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Moxifloxacin",
+      "generic_name": "Moxifloxacin",
+      "brand_names": [
+        "Vigamox",
+        "Moxicip",
+        "Avelox"
+      ],
+      "documented_uses": "Fluoroquinolone used as eye drops for bacterial conjunctivitis or oral tablets for susceptible bacterial infections.",
+      "standard_instructions": "Follow ophthalmic vs. oral instructions strictly.",
+      "key_warnings": "Oral moxifloxacin carries systemic fluoroquinolone tendon and QT-interval warnings.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Carboxymethylcellulose",
+      "generic_name": "Carboxymethylcellulose",
+      "brand_names": [
+        "Refresh Tears",
+        "Lubrex"
+      ],
+      "documented_uses": "Lubricating eye drops used to soothe dry, irritated eyes.",
+      "standard_instructions": "Instill 1\u20132 drops into the affected eye(s) as needed.",
+      "key_warnings": "Keep dropper tip sterile; seek evaluation for eye pain or vision changes.",
+      "source_name": "MedlinePlus / Clinical Reference"
+    },
+    {
+      "canonical_name": "Vitamin E",
+      "generic_name": "Tocopherol (Vitamin E)",
+      "brand_names": [
+        "Evion",
+        "Evion 400"
+      ],
+      "documented_uses": "Vitamin E supplement used to address deficiency or clinician-directed supplementation.",
+      "standard_instructions": "Take with a meal.",
+      "key_warnings": "High doses may modestly increase bleeding risk if taking warfarin or antiplatelets.",
+      "source_name": "NIH ODS / MedlinePlus"
+    },
+    {
+      "canonical_name": "Biotin",
+      "generic_name": "Biotin (Vitamin B7)",
+      "brand_names": [
+        "Keraglo",
+        "Biotin 10mg"
+      ],
+      "documented_uses": "B-vitamin supplement often taken for biotin deficiency or hair/nail nutrition.",
+      "standard_instructions": "Take once daily with water.",
+      "key_warnings": "IMPORTANT: High-dose biotin can falsify blood lab results (including thyroid and troponin heart tests)\u2014inform labs before blood draws.",
+      "source_name": "FDA Safety Communication"
+    },
+    {
+      "canonical_name": "Sodium Valproate",
+      "generic_name": "Sodium Valproate / Valproic Acid",
+      "brand_names": [
+        "Valparin",
+        "Encorate",
+        "Depakote"
+      ],
+      "documented_uses": "Medication used to control seizures, bipolar mania, and migraine prevention.",
+      "standard_instructions": "Take consistently with food; never stop abruptly.",
+      "key_warnings": "Carries strict warnings in pregnancy (birth defects) and requires liver/pancreas monitoring.",
+      "source_name": "FDA Boxed Warning / MedlinePlus"
+    },
+    {
+      "canonical_name": "Carbamazepine",
+      "generic_name": "Carbamazepine",
+      "brand_names": [
+        "Tegretol",
+        "Zen",
+        "Mazetol"
+      ],
+      "documented_uses": "Medication used for epilepsy, trigeminal neuralgia nerve pain, and bipolar disorder.",
+      "standard_instructions": "Take with food; avoid grapefruit juice and never stop abruptly.",
+      "key_warnings": "Has extensive drug interactions and requires blood-count/sodium monitoring.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Phenytoin",
+      "generic_name": "Phenytoin",
+      "brand_names": [
+        "Eptoin",
+        "Dilantin"
+      ],
+      "documented_uses": "Anti-seizure medication used to prevent and control tonic-clonic and focal seizures.",
+      "standard_instructions": "Take at consistent times daily; maintain good dental hygiene and attend blood-level checks.",
+      "key_warnings": "Narrow therapeutic range with many drug interactions; never stop suddenly.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Risperidone",
+      "generic_name": "Risperidone",
+      "brand_names": [
+        "Risdone",
+        "Risperdal",
+        "Sizodon"
+      ],
+      "documented_uses": "Medication prescribed for schizophrenia, bipolar mania, and irritability in autism.",
+      "standard_instructions": "Take consistently as prescribed; do not discontinue abruptly.",
+      "key_warnings": "Monitor weight, blood sugar, drowsiness, and involuntary muscle movements.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Olanzapine",
+      "generic_name": "Olanzapine",
+      "brand_names": [
+        "Oleanz",
+        "Zyprexa"
+      ],
+      "documented_uses": "Medication prescribed for schizophrenia and bipolar disorder.",
+      "standard_instructions": "Usually taken once daily at bedtime.",
+      "key_warnings": "Can cause drowsiness, significant weight gain, and elevated blood sugar/cholesterol.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Quetiapine",
+      "generic_name": "Quetiapine",
+      "brand_names": [
+        "Seroquel",
+        "Qutipin"
+      ],
+      "documented_uses": "Medication prescribed for bipolar disorder, schizophrenia, and adjunct depression treatment.",
+      "standard_instructions": "Take as directed; rise slowly to avoid dizziness.",
+      "key_warnings": "May cause sedation, metabolic changes, and dizziness upon standing.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Mirtazapine",
+      "generic_name": "Mirtazapine",
+      "brand_names": [
+        "Mirtaz",
+        "Remeron"
+      ],
+      "documented_uses": "Antidepressant prescribed for major depressive disorder and sometimes appetite/sleep support.",
+      "standard_instructions": "Usually taken once daily at bedtime.",
+      "key_warnings": "Causes drowsiness and increased appetite; avoid alcohol.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Venlafaxine",
+      "generic_name": "Venlafaxine",
+      "brand_names": [
+        "Effexor",
+        "Venlor"
+      ],
+      "documented_uses": "SNRI prescribed for depression, generalized anxiety, and panic disorder.",
+      "standard_instructions": "Take extended-release capsules with food at the same time daily; do not stop abruptly.",
+      "key_warnings": "Stopping suddenly causes strong discontinuation symptoms; monitor blood pressure and serotonin interactions.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Clonazepam + Escitalopram",
+      "generic_name": "Escitalopram + Clonazepam",
+      "brand_names": [
+        "Nexito Plus",
+        "Serta-Plus"
+      ],
+      "documented_uses": "Combination tablet used short-term when initiating anxiety/depression treatment.",
+      "standard_instructions": "Take strictly as directed; avoid alcohol and driving if drowsy.",
+      "key_warnings": "Contains a benzodiazepine (dependence/sedation warning) and SSRI; do not stop abruptly.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Ursodeoxycholic + Silymarin",
+      "generic_name": "Silymarin",
+      "brand_names": [
+        "Silybon",
+        "Liveril"
+      ],
+      "documented_uses": "Milk thistle extract supplement used to support liver wellness.",
+      "standard_instructions": "Take after meals as directed.",
+      "key_warnings": "Check with your physician if you take narrow-window prescription medicines.",
+      "source_name": "NCCIH / Clinical Reference"
+    },
+    {
+      "canonical_name": "L-Carnitine",
+      "generic_name": "Levocarnitine",
+      "brand_names": [
+        "Carnitor",
+        "Carnisure"
+      ],
+      "documented_uses": "Supplement used for carnitine deficiency and clinician-directed metabolic support.",
+      "standard_instructions": "Take with or after meals.",
+      "key_warnings": "May cause mild stomach upset or fishy body odor at high doses.",
+      "source_name": "FDA DailyMed / NIH ODS"
+    },
+    {
+      "canonical_name": "Coenzyme Q10",
+      "generic_name": "Ubidecarenone (CoQ10)",
+      "brand_names": [
+        "CoQ10",
+        "UbiQ"
+      ],
+      "documented_uses": "Supplement sometimes used alongside statins or for mitochondrial nutrition.",
+      "standard_instructions": "Take with a fat-containing meal for better absorption.",
+      "key_warnings": "May mildly lower blood pressure or reduce warfarin effect\u2014inform your doctor if on blood thinners.",
+      "source_name": "NCCIH / MedlinePlus"
+    },
+    {
+      "canonical_name": "Domperidone + Pantoprazole",
+      "generic_name": "Pantoprazole + Domperidone",
+      "brand_names": [
+        "Pantocid-DSR"
+      ],
+      "documented_uses": "Combination capsule for acid reflux and nausea.",
+      "standard_instructions": "Take before breakfast.",
+      "key_warnings": "Verify heart rhythm cautions.",
+      "source_name": "CDSCO"
+    },
+    {
+      "canonical_name": "Metformin + Sitagliptin",
+      "generic_name": "Sitagliptin + Metformin",
+      "brand_names": [
+        "Janumet",
+        "Istamet"
+      ],
+      "documented_uses": "Dual oral diabetes tablet helping improve fasting and post-meal glucose control.",
+      "standard_instructions": "Take with meals to reduce stomach upset.",
+      "key_warnings": "Inform doctors before contrast imaging; seek urgent care for severe abdominal pain or lactic acidosis symptoms.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Metformin + Vildagliptin",
+      "generic_name": "Vildagliptin + Metformin",
+      "brand_names": [
+        "Galvus Met",
+        "Zomelis Met"
+      ],
+      "documented_uses": "Combination diabetes tablet for type 2 diabetes.",
+      "standard_instructions": "Take with meals twice daily as prescribed.",
+      "key_warnings": "Periodic liver and kidney tests recommended.",
+      "source_name": "EMA / Clinical Reference"
+    },
+    {
+      "canonical_name": "Metformin + Dapagliflozin",
+      "generic_name": "Dapagliflozin + Metformin",
+      "brand_names": [
+        "Xigduo",
+        "Oxra-M"
+      ],
+      "documented_uses": "Combination diabetes medicine that lowers blood sugar and supports heart/kidney health.",
+      "standard_instructions": "Take with food and drink adequate water.",
+      "key_warnings": "Watch for dehydration, urinary infections, and inform doctors before surgery or contrast dye.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Amisulpride",
+      "generic_name": "Amisulpride",
+      "brand_names": [
+        "Solian",
+        "Amazeo"
+      ],
+      "documented_uses": "Medication prescribed for mood/psychotic disorders at specialist-directed doses.",
+      "standard_instructions": "Take as directed; do not stop abruptly.",
+      "key_warnings": "May prolong QT interval or raise prolactin levels.",
+      "source_name": "EMA / Clinical Reference"
+    },
+    {
+      "canonical_name": "Hyoscine",
+      "generic_name": "Hyoscine Butylbromide",
+      "brand_names": [
+        "Buscopan"
+      ],
+      "documented_uses": "Antispasmodic tablet used for painful stomach, bowel, or bladder cramps.",
+      "standard_instructions": "Take as directed with water; do not crush.",
+      "key_warnings": "Avoid in narrow-angle glaucoma; causes dry mouth or blurred vision.",
+      "source_name": "NHS / Clinical Reference"
+    },
+    {
+      "canonical_name": "Racecadotril",
+      "generic_name": "Racecadotril",
+      "brand_names": [
+        "Redotil",
+        "Zedott"
+      ],
+      "documented_uses": "Antidiarrheal medication that reduces excess intestinal water secretion without slowing gut motility.",
+      "standard_instructions": "Take before main meals alongside oral rehydration solution.",
+      "key_warnings": "Seek medical care if diarrhea lasts >48 hours or has blood/high fever.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Mosapride",
+      "generic_name": "Mosapride",
+      "brand_names": [
+        "Moza",
+        "Mosid"
+      ],
+      "documented_uses": "Gastrointestinal motility agent used for bloating, reflux, and early fullness.",
+      "standard_instructions": "Take before or after meals as directed.",
+      "key_warnings": "Report dizziness or abdominal cramping.",
+      "source_name": "Clinical Reference"
+    },
+    {
+      "canonical_name": "Desloratadine",
+      "generic_name": "Desloratadine",
+      "brand_names": [
+        "Clarinex",
+        "Deslor"
+      ],
+      "documented_uses": "Long-acting antihistamine for allergic rhinitis and hives.",
+      "standard_instructions": "Take once daily with or without food.",
+      "key_warnings": "Generally non-sedating.",
+      "source_name": "FDA DailyMed / MedlinePlus"
+    },
+    {
+      "canonical_name": "Oxymetazoline",
+      "generic_name": "Oxymetazoline",
+      "brand_names": [
+        "Otrivin",
+        "Nasivion",
+        "Afrin"
+      ],
+      "documented_uses": "Fast-acting nasal spray for short-term relief of blocked nose.",
+      "standard_instructions": "Use for NO MORE than 3\u20135 consecutive days.",
+      "key_warnings": "Overuse beyond 3\u20135 days causes severe rebound nasal congestion (rhinitis medicamentosa).",
+      "source_name": "MedlinePlus / NHS"
+    },
+    {
+      "canonical_name": "Diclofenac + Paracetamol",
+      "generic_name": "Diclofenac + Paracetamol",
+      "brand_names": [
+        "Reactin Plus",
+        "Voveran Plus"
+      ],
+      "documented_uses": "Pain and fever combination tablet used short-term for musculoskeletal or dental pain.",
+      "standard_instructions": "Take after food; avoid taking extra paracetamol or NSAIDs.",
+      "key_warnings": "Carries stomach bleeding and paracetamol liver-limit warnings.",
+      "source_name": "CDSCO / Clinical Reference"
+    }
+  ]
+}
